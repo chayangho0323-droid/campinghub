@@ -1,5 +1,1699 @@
 [
   {
+    "contentId": "471",
+    "name": "금산산림문화타운캠핑장",
+    "type": "일반야영장",
+    "operator": "국립",
+    "lineIntro": "원시림에서 즐기는 산림생태종합휴양단지",
+    "intro": "금산산림문화타운 캠핑장은 충청남도 금산군 남이면 건천리에 위치하며, 남이자연휴양림과 금산생태숲, 느티골 삼림욕장이 위치한 금산산림문화타운 내에 자리했다.   금산에서 30분, 대전에서 1시간 거리에 위치한 이곳은 매표소에서부터 제1캠핑장 14개, 제2캠핑장 18개, 제3캠핑장 42개 등 총 74면의 야영데크가 조성되어 있다. 제1캠핑장 건너편에는 펜션형 숲속의집 14동이 위치해 있다. 제1캠핑장은 전기 사용이 불가하며, 제2~3 캠핑장에는 전기시설이 되어 있다. 각 캠핑장에는 남녀 화장실 각 1개소, 남녀 샤워실 각 1개소, 개수대 1개소가 마련되어 있다. 제2캠핑장 관리동에 매점을 운영하고 있다.   야영장은 휴양림과 산책로로 연결되어 있어 산림휴양관, 생태숲학습관, 목재문화체험장, 하늘다리, 하늘슬라이드, 하늘데크 등을 산책할 수 있다. 야영장 입장 시 입장료와 주차료를 별도로 지불해야 한다.   야영장 주변에는 대둔산, 적벽강, 금산인삼관, 칠백의총, 육백고지전승기념탑 등이 있어 연계관광이 용이하다. 주변에는 변변한 식당이 없으나 금산 읍내로 가면 금산시장이나 금산인삼관 인근에 인삼을 재료로 하는 여러 음식점이 많다.",
+    "address": "충청남도 금산군 남이면 느티골길 200",
+    "region": "충청남도",
+    "sigungu": "금산군",
+    "lat": "36.0678018919721",
+    "lng": "127.368837163241",
+    "tel": "041-753-5706",
+    "homepage": "http://forestown.geumsan.go.kr/html/kr/index.html",
+    "reserveUrl": "http://forestown.geumsan.go.kr/html/kr/",
+    "image": "https://gocamping.or.kr/upload/camp/471/thumb/thumb_720_4279eAFdj9sxImj3R5HqQY6U.jpg",
+    "facilities": "전기,무선인터넷,물놀이장,놀이터,운동시설,마트.편의점",
+    "pet": "불가능",
+    "brazier": "불가",
+    "theme": "일출명소,일몰명소,봄꽃여행,여름물놀이,가을단풍명소,걷기길",
+    "operPeriod": "봄,여름,가을",
+    "siteCounts": {
+      "general": 0,
+      "auto": 74,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 6,
+    "showers": 6,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "테크",
+    "location": "산,숲,계곡",
+    "insurance": true,
+    "program": "오감만족 숲 및 목공체험프로그램",
+    "rental": "",
+    "nearbyFac": "계곡 물놀이,산책로,수영장,농어촌체험시설",
+    "feature": "휴양림 안에 위치",
+    "tooltip": "",
+    "siteDistance": 3,
+    "siteSize": "3×4m",
+    "trailerOk": true,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 12,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [],
+    "nearbyFood": [],
+    "transit": {
+      "stops": [
+        {
+          "name": "남이자연휴양림",
+          "dist": 283,
+          "walkMin": 4
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "2063",
+    "name": "한별마을 야영장",
+    "type": "일반야영장",
+    "operator": "민간",
+    "lineIntro": "",
+    "intro": "",
+    "address": "강원특별자치도 양양군 서면 영덕리 455",
+    "region": "강원특별자치도",
+    "sigungu": "양양군",
+    "lat": "37.9983725444967",
+    "lng": "128.539084139275",
+    "tel": "033-673-3808",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "https://gocamping.or.kr/upload/camp/2063/thumb/thumb_720_7720XjAre9q72EMNQFmPfPWc.jpg",
+    "facilities": "전기,무선인터넷,장작판매,온수,운동시설",
+    "pet": "불가능",
+    "brazier": "개별",
+    "theme": "여름물놀이,가을단풍명소",
+    "operPeriod": "봄,여름,가을",
+    "siteCounts": {
+      "general": 25,
+      "auto": 5,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 2,
+    "showers": 1,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "테크",
+    "location": "계곡",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "계곡 물놀이",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "2×3m",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 20,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "양양 에너지팜",
+        "dist": 2438,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/63/3387363_image2_1.JPG",
+        "addr": "강원특별자치도 양양군 서면 산얏골길 23-51"
+      },
+      {
+        "name": "미천골계곡",
+        "dist": 4068,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/17/3493217_image2_1.jpg",
+        "addr": "강원특별자치도 양양군 서면 구룡령로"
+      },
+      {
+        "name": "공수전계곡",
+        "dist": 4414,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/05/3045905_image2_1.jpg",
+        "addr": "강원특별자치도 양양군 서면 공수전리"
+      },
+      {
+        "name": "설피마을",
+        "dist": 4521,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3397222_image2_1.JPG",
+        "addr": "강원특별자치도 인제군 기린면 설피밭길 434"
+      },
+      {
+        "name": "불바라기약수터",
+        "dist": 8419,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/92/3544492_image2_1.jpg",
+        "addr": "강원특별자치도 양양군 서면 미천리"
+      }
+    ],
+    "nearbyFood": [],
+    "transit": {
+      "stops": [
+        {
+          "name": "서양양IC(미정차)",
+          "dist": 686,
+          "walkMin": 10
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "3394",
+    "name": "학암포자동차야영장",
+    "type": "자동차야영장",
+    "operator": "국립",
+    "lineIntro": "학암포 해변에 위치한 캠핑장",
+    "intro": "학암포 자동차야영장은 충남 태안군 원북면에 자리 잡고 있다. 태안군청을 기점으로 약 24km 거리에 있으며, 차량을 이용해 서해로, 원이로, 옥파로를 차례로 거치면 닿는다. 도착까지 소요시간은 35분 남짓이다. 이곳은 학암포 해변에 조성해 여름 휴가철 해수욕과 함께 캠핑을 즐길 수 있다. 캠핑장에는 파쇄석으로 이뤄진 야영장 100면을 마련했다. 사이트 크기와 개수는 가로 3m 세로 4m 84면이다. 그 외 카라반, 트레일러 사이트 16면을 갖췄다. 카라반, 트레일러의 경우 이용료는 일반 야영장과 동일하다. 화로대, 전기를 이용할 수 있다. 캠핑장은 사계절 내내 운영하며, 예약은 온라인 실시간으로만 받는다. 매점은 7~8월 한시적으로 운영한다. 아울러 반려견은 동반 입장이 불가능하다.  캠핑장 인근에는 태안 신두리 해안사구, 솔향기길 등 여행지가 많아 연계관광이 손쉽다. 박속밀국낙지탕을 맛볼 수 있는 원풍식당도 있다.",
+    "address": "충청남도 태안군 원북면 옥파로 1152-37 ",
+    "region": "충청남도",
+    "sigungu": "태안군",
+    "lat": "36.8979948831707",
+    "lng": "126.207264666745",
+    "tel": "070-7601-4033",
+    "homepage": "https://reservation.knps.or.kr",
+    "reserveUrl": "https://reservation.knps.or.kr",
+    "image": "https://gocamping.or.kr/upload/camp/3394/thumb/thumb_720_8481tlbPw77QO0qbTgrddZya.jpg",
+    "facilities": "전기,온수,운동시설",
+    "pet": "불가능",
+    "brazier": "개별",
+    "theme": "여름물놀이",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 0,
+      "auto": 86,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 4,
+    "showers": 2,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "파쇄석",
+    "location": "해변",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "해수욕",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 1,
+    "siteSize": "3×4m",
+    "trailerOk": true,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 51,
+      "water": 4,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "[태안 해변길] 1코스 바라길",
+        "dist": 206,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/36/3558536_image2_1.jpg",
+        "addr": "충청남도 태안군 원북면 황촌리"
+      },
+      {
+        "name": "학암포해수욕장",
+        "dist": 295,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/45/3340745_image2_1.jpg",
+        "addr": "충청남도 태안군 원북면 옥파로 1163-27"
+      },
+      {
+        "name": "학암포선착장",
+        "dist": 464,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3450842_image2_1.png",
+        "addr": "충청남도 태안군 원북면 방갈리 515-241"
+      },
+      {
+        "name": "구례포해수욕장",
+        "dist": 1571,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/17/3055617_image2_1.jpg",
+        "addr": "충청남도 태안군 원북면 황촌리"
+      },
+      {
+        "name": "먼동해수욕장",
+        "dist": 2376,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/45/3450845_image2_1.jpg",
+        "addr": "충청남도 태안군 원북면 구례포길 47-508"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "이원식당",
+        "dist": 7124,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/06/579606_image2_1.jpg",
+        "addr": "충청남도 태안군 이원면 원이로 1539"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "학암포",
+          "dist": 153,
+          "walkMin": 2
+        },
+        {
+          "name": "방갈2리.관리공단",
+          "dist": 190,
+          "walkMin": 3
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "7360",
+    "name": "개똥이네캠핑장",
+    "type": "일반야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "금·토·일·월 및 공휴일·연휴 운영",
+    "address": "강원특별자치도 홍천군 북방면 원소길 25",
+    "region": "강원특별자치도",
+    "sigungu": "홍천군",
+    "lat": "37.7197760265949",
+    "lng": "127.760581784711",
+    "tel": "010-4065-9277",
+    "homepage": "https://gaeddongine.pages.dev/",
+    "reserveUrl": "https://www.gaeddongine.com/",
+    "image": "https://gocamping.or.kr/upload/camp/7360/thumb/thumb_720_3574jbveflmlDp8IqHZBJHmX.jpg",
+    "facilities": "",
+    "pet": "가능",
+    "brazier": "개별",
+    "theme": "",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [],
+    "nearbyFood": [
+      {
+        "name": "군자숯불닭갈비",
+        "dist": 4505,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/65/2776965_image2_1.JPG",
+        "addr": "강원특별자치도 춘천시 동산면 종자리로 148-8"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "원소리막국수",
+          "dist": 199,
+          "walkMin": 3
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "7653",
+    "name": "방길낚시캠핑장",
+    "type": "일반야영장",
+    "operator": "민간",
+    "lineIntro": "방길저수지가 보이는 캠핑장&카라반",
+    "intro": "전주에서 옥정호 가는 길에 방길 리가 있고 마을 안쪽에 크지는 않지만 퍽이아 아름다운 방길저수지가 있다. 방길낚시 캠핑장은 바로 이곳 방길저수지 안쪽에 위치하고 있다. 호수변 끝자락이 캠핑장과 연결되어 있고 저수지로 흘러드는 물길이 캠핑장 중간을 지난다. 때문에 캠핑장에서 내다보이는 저수지와 주변산세가 일품이다. 이곳 캠핑장은 일반야영장구역과 카라반구역으로 나뉘어져 있다. 카라반은 저수지와 붙어 있어 야외 데크에 앉으면 호숫가 프라이빗 별장에 와 있는 양 만족스럽다.   ",
+    "address": "전북특별자치도 임실군 신덕면 삼길1길 155-77",
+    "region": "전북특별자치도",
+    "sigungu": "임실군",
+    "lat": "35.6822033",
+    "lng": "127.1321874",
+    "tel": "0507-1375-9057",
+    "homepage": "https://banggil.modoo.at/",
+    "reserveUrl": "https://naver.me/5eGZcszc",
+    "image": "https://gocamping.or.kr/upload/camp/7653/thumb/thumb_720_0742nmknPtWTO7pThJCPJJsb.jpg",
+    "facilities": "전기,무선인터넷,장작판매,온수,트렘폴린,물놀이장,놀이터,산책로,운동시설,마트.편의점",
+    "pet": "가능",
+    "brazier": "개별",
+    "theme": "일출명소,일몰명소,낚시,봄꽃여행,여름물놀이,겨울눈꽃명소,걷기길",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 10,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 4
+    },
+    "toilets": 2,
+    "showers": 4,
+    "glampFacilities": "",
+    "caravanFacilities": "침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실",
+    "siteBottom": "파쇄석,테크",
+    "location": "산,호수",
+    "insurance": true,
+    "program": "민물낚시체험",
+    "rental": "화로대,일산화탄소감지기",
+    "nearbyFac": "계곡 물놀이,산책로,낚시,수영장,어린이놀이시설",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": true,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 20,
+      "water": 1,
+      "sand": 1,
+      "sensor": 4
+    },
+    "reserveType": "전화,온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "오봉산(완주)",
+        "dist": 4205,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/95/3562495_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 구이면 백여리 소모마을 일원"
+      },
+      {
+        "name": "아쿠아틱파크 아마존",
+        "dist": 4633,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/36/2828136_image2_1.png",
+        "addr": "전북특별자치도 완주군 구이면 항가리"
+      },
+      {
+        "name": "옥정호",
+        "dist": 5039,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/41/3372641_image2_1.jpg",
+        "addr": "전북특별자치도 임실군 운암면 마암리"
+      },
+      {
+        "name": "요산공원",
+        "dist": 5855,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/34/3536834_image2_1.jpg",
+        "addr": "전북특별자치도 임실군 운암면 입석1길 59"
+      },
+      {
+        "name": "학천서원",
+        "dist": 6079,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/06/3562406_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 구이면 상학길 50-8"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "헤일로92",
+        "dist": 1845,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/51/2902251_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 구이로 1082-28"
+      },
+      {
+        "name": "카페 리보키",
+        "dist": 5202,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/66/2855366_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 신뱅이길 60-7"
+      },
+      {
+        "name": "행복정거장 모악산점",
+        "dist": 5623,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/48/3572348_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 구이면 모악산길 95"
+      },
+      {
+        "name": "소야",
+        "dist": 5626,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/75/2837275_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 모악산길 78-4"
+      },
+      {
+        "name": "학래촌",
+        "dist": 5794,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/03/2851303_image2_1.jpg",
+        "addr": "전북특별자치도 완주군 구이면 구이로 1502-1"
+      }
+    ]
+  },
+  {
+    "contentId": "7728",
+    "name": "원's 캠핑장",
+    "type": "일반야영장",
+    "operator": "민간",
+    "lineIntro": "석모도 해명산 자락에 위치한 바다전망 캠핑장",
+    "intro": "원스캠핑장은 석모도 해명산 자락에 위치하고 있다. 석모대교를 넘어 보문선착장을 지나 보문사을 향해 가다가 석모도 해수온탕쪽으로 우회전해 들어가면 된다. 산쪽으로 조금만 올라가면 오른쪽 언덕빼기에 원스 캠핑장이 나타난다. 원스캠핑장은 수영장을 갖추고 있으며 모든 사이트에서 바다가 바라보이는 전망좋은 곳이다. 보문사, 민머루해수욕장, 어류정항, 석모도 온천등과 차량으로 20분이내의 거리라 연계여행을 하기에 아주 좋다.",
+    "address": "인천광역시 강화군 삼산면 삼산남로604번길 37",
+    "region": "인천광역시",
+    "sigungu": "강화군",
+    "lat": "37.6768865674455",
+    "lng": "126.338717658525",
+    "tel": "010-6408-9365",
+    "homepage": "http://www.wonscamp.co.kr/",
+    "reserveUrl": "",
+    "image": "https://gocamping.or.kr/upload/camp/7728/thumb/thumb_720_7594GbHqI8tdYpYTcvxA1WbE.jpg",
+    "facilities": "전기,무선인터넷,장작판매,온수,물놀이장,운동시설",
+    "pet": "가능(소형견)",
+    "brazier": "개별",
+    "theme": "여름물놀이",
+    "operPeriod": "봄,여름,가을",
+    "siteCounts": {
+      "general": 18,
+      "auto": 15,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 2,
+    "showers": 2,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "파쇄석,테크",
+    "location": "해변,산",
+    "insurance": true,
+    "program": "",
+    "rental": "화로대",
+    "nearbyFac": "낚시,해수욕,강/물놀이",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 3,
+    "siteSize": "4×6m",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 13,
+      "water": 0,
+      "sand": 0,
+      "sensor": 1
+    },
+    "reserveType": "전화,온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "신주소: 인천시 강화군 삼산면 삼산남로 604번길 37 구주소: 인천시 강화군 삼산면 매음리 544-1  대중교통:  1.버스로 서울에서 출발시: 신촌역 현대백화점 3000번버스 - 강화버스터미널하차 - 강화버스터미널에서 38B, 38A, 31A, 35B,- 내건너(90-167) 에서 하차 - 도보 5분거리",
+    "updated": "2026-12-01",
+    "nearbySpots": [],
+    "nearbyFood": [
+      {
+        "name": "토담마을",
+        "dist": 2964,
+        "image": "",
+        "addr": "인천광역시 강화군 삼산면 삼산남로 910"
+      },
+      {
+        "name": "산당",
+        "dist": 4040,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/33/2780333_image2_1.jpg",
+        "addr": "인천광역시 강화군 내가면 해안서로 987"
+      },
+      {
+        "name": "강화어부네꽃게탕",
+        "dist": 4364,
+        "image": "",
+        "addr": "인천광역시 강화군 내가면 해안서로 920"
+      },
+      {
+        "name": "용궁횟집",
+        "dist": 5986,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/17/2787517_image2_1.jpg",
+        "addr": "인천광역시 강화군 화도면 해안남로 2805"
+      },
+      {
+        "name": "장곶횟집",
+        "dist": 6368,
+        "image": "",
+        "addr": "인천광역시 강화군 화도면 해안남로 2532"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "내건너",
+          "dist": 333,
+          "walkMin": 5
+        },
+        {
+          "name": "웃말",
+          "dist": 529,
+          "walkMin": 8
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "7851",
+    "name": "다그린 캠핑장",
+    "type": "일반야영장",
+    "operator": "민간",
+    "lineIntro": "",
+    "intro": "강원도 영월군 주천면 판운리에 소재하며 평창강맑은물과 청정환경속에 판운섶다리가 있어 체험과 보보스캇캠핑장 메타스퀘어길을 이용 가능한 캠핑장",
+    "address": "강원특별자치도 영월군 주천면 미다리길 58",
+    "region": "강원특별자치도",
+    "sigungu": "영월군",
+    "lat": "37.2915377720551",
+    "lng": "128.326563616514",
+    "tel": "010-5123-0156",
+    "homepage": "http://www.pcamp.kr/",
+    "reserveUrl": "",
+    "image": "https://gocamping.or.kr/upload/camp/7851/thumb/thumb_720_0848csJyEQpD9d94GALE7Kzo.jpg",
+    "facilities": "전기,무선인터넷,장작판매,온수,트렘폴린,물놀이장,운동시설",
+    "pet": "가능(소형견)",
+    "brazier": "개별",
+    "theme": "가을단풍명소,겨울눈꽃명소",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 30,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 1,
+    "showers": 1,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "파쇄석",
+    "location": "강",
+    "insurance": true,
+    "program": "",
+    "rental": "릴선,화로대",
+    "nearbyFac": "어린이놀이시설",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": true,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 15,
+      "water": 1,
+      "sand": 5,
+      "sensor": 3
+    },
+    "reserveType": "전화,온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "영월 섶다리 마을",
+        "dist": 2121,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/40/3532240_image2_1.jpg",
+        "addr": "강원특별자치도 영월군 주천면 평창강로 262-7"
+      },
+      {
+        "name": "영월 술빛고을",
+        "dist": 5546,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/76/3375176_image2_1.JPG",
+        "addr": "강원특별자치도 영월군 주천면 주천로 103"
+      },
+      {
+        "name": "요선정·요선암",
+        "dist": 5781,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/46/2922046_image2_1.jpg",
+        "addr": "강원특별자치도 영월군 무릉도원면 도원운학로 13-39"
+      },
+      {
+        "name": "요선암 돌개구멍 (강원고생대 국가지질공원)",
+        "dist": 5785,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/60/2990960_image2_1.jpg",
+        "addr": "강원특별자치도 영월군 무릉도원면 도원운학로 13-39"
+      },
+      {
+        "name": "영월 무릉리 마애여래좌상",
+        "dist": 5785,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/94/3375994_image2_1.JPG",
+        "addr": "강원특별자치도 영월군 무릉도원면 도원운학로 13-39"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "한반도장수촌",
+        "dist": 6349,
+        "image": "",
+        "addr": "강원특별자치도 영월군 한반도면 서면장터로 335-1"
+      },
+      {
+        "name": "약수돌집",
+        "dist": 6944,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/76/2795976_image2_1.jpg",
+        "addr": "강원특별자치도 평창군 평창읍 평창강로 1110"
+      },
+      {
+        "name": "옹달샘",
+        "dist": 9203,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/87/2793587_image2_1.jpg",
+        "addr": "강원특별자치도 평창군 평창읍 평창강로 1423-3"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "판운",
+          "dist": 367,
+          "walkMin": 5
+        },
+        {
+          "name": "장충약수터",
+          "dist": 419,
+          "walkMin": 6
+        }
+      ],
+      "parking": [
+        {
+          "name": "판운쉼터 앞",
+          "se": "공영",
+          "type": "노외",
+          "cap": 8,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "033-370-2486",
+          "dist": 377,
+          "walkMin": 6
+        },
+        {
+          "name": "장충약수터 앞",
+          "se": "공영",
+          "type": "노외",
+          "cap": 15,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "033-370-2486",
+          "dist": 416,
+          "walkMin": 6
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "8043",
+    "name": "아만다글램핑 키즈풀빌라펜션",
+    "type": "일반야영장",
+    "operator": "민간",
+    "lineIntro": "",
+    "intro": "",
+    "address": "경기도 가평군 조종면 와곡길 120",
+    "region": "경기도",
+    "sigungu": "가평군",
+    "lat": "37.8691786",
+    "lng": "127.3544156",
+    "tel": "070-4464-7881",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "불가능",
+    "brazier": "개별",
+    "theme": "",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "산",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [],
+    "nearbyFood": [
+      {
+        "name": "산이좋은사람들",
+        "dist": 564,
+        "image": "",
+        "addr": "경기도 가평군 조종면 와곡길 3-16"
+      },
+      {
+        "name": "현등식당",
+        "dist": 637,
+        "image": "",
+        "addr": "경기도 가평군 조종면 현등사길 12-16"
+      },
+      {
+        "name": "할머니손두부",
+        "dist": 666,
+        "image": "",
+        "addr": "경기도 가평군 조종면 현등사길 15"
+      },
+      {
+        "name": "황토가든",
+        "dist": 735,
+        "image": "",
+        "addr": "경기도 가평군 조종면 현등사길 25"
+      },
+      {
+        "name": "사랑굿숯불닭갈비막국수",
+        "dist": 1820,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/44/2853044_image2_1.jpg",
+        "addr": "경기도 가평군 운악청계로 419 사랑굿 오리꽥꽥"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "와곡",
+          "dist": 132,
+          "walkMin": 2
+        },
+        {
+          "name": "운악산.현등사입구",
+          "dist": 133,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "운악산 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 319,
+          "fee": "1일 2,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-580-2075",
+          "dist": 743,
+          "walkMin": 11
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "8135",
+    "name": "우이동 가족캠핑장",
+    "type": "일반야영장",
+    "operator": "공립",
+    "lineIntro": "북한산과 우이천이 만나는 곳. 도심속 자연 캠핑장",
+    "intro": "우이동 가족캠핑장은 전철역 바로 옆에 조성된 도심 캠핑장임에도 전망이 아주 좋다. 북한산 백운대가 바로 올려다 보이고 우이계곡을 끼고 있으며 주변에는 이름난 카페들도 여럿 있다.  데크 사이트 27개, 글램핑 4동을 갖춘 제법 큰 규모로 서울시에서 운영한다. 북한산 등산과 둘레길 산책, 4.19 민주묘지와 순례길 등 다양한 역사 문화를 체험할 수 있는 다양한 시설 등이 있다. 오토캠핑장은 아니지만, 주차장에서 사이트까지 이동을 도와줄 웨건을 대여해 주고 있어서 큰 불편은 없다. 다양한 캠핑 용품 및 난로 등도 대여가 가능하고, 식료품들도 잘 구비되어 있다. 무엇보다 가격도 저렴하고 접근성도 좋아서 인기가 많다.",
+    "address": "서울특별시 강북구 삼양로181길 28 (우이동)",
+    "region": "서울특별시",
+    "sigungu": "강북구",
+    "lat": "37.6654935281074",
+    "lng": "127.011494400037",
+    "tel": "02-944-2941",
+    "homepage": "https://www.seoul.go.kr/storyw/campingjang/ui.do",
+    "reserveUrl": "https://tickets.interpark.com/goods/21000833",
+    "image": "https://gocamping.or.kr/upload/camp/8135/thumb/thumb_720_46363fZ63lItjyOy7W8fElcV.jpg",
+    "facilities": "전기,무선인터넷,온수,놀이터,운동시설",
+    "pet": "불가능",
+    "brazier": "개별",
+    "theme": "봄꽃여행,가을단풍명소,걷기길",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 27,
+      "auto": 0,
+      "glamp": 4,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "침대,에어컨,냉장고,유무선인터넷,난방기구",
+    "caravanFacilities": "",
+    "siteBottom": "테크",
+    "location": "산",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "계곡 물놀이,산책로",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "온라인실시간예약",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "북한산 백운대(우이동)",
+        "dist": 1993,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/2795083_image2_1.jpeg",
+        "addr": "서울특별시 강북구 도선사길 234 (우이동)"
+      },
+      {
+        "name": "천축사(서울)",
+        "dist": 3295,
+        "image": "",
+        "addr": "서울특별시 도봉구 도봉산길 92-2 (도봉동)"
+      },
+      {
+        "name": "승가사(서울)",
+        "dist": 6228,
+        "image": "",
+        "addr": "서울특별시 종로구 비봉4길 213 (구기동)"
+      },
+      {
+        "name": "서울교통공사 지축차량사업소",
+        "dist": 9006,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/44/3501444_image2_1.jpg",
+        "addr": "경기도 고양시 덕양구 삼송로 300"
+      },
+      {
+        "name": "오미요리연구소",
+        "dist": 9502,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/34/3428434_image2_1.JPG",
+        "addr": "서울특별시 동대문구 약령시로 97-1 (제기동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "황금정원",
+        "dist": 624,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/11/2832811_image2_1.jpg",
+        "addr": "서울특별시 도봉구 방학로 312"
+      },
+      {
+        "name": "미림산장",
+        "dist": 1100,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/71/2840171_image2_1.jpg",
+        "addr": "서울특별시 강북구 삼양로181길 253 (우이동)"
+      },
+      {
+        "name": "대문한정식",
+        "dist": 1440,
+        "image": "",
+        "addr": "서울특별시 도봉구 시루봉로 139-6"
+      },
+      {
+        "name": "이설함흥냉면",
+        "dist": 2016,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/05/2840205_image2_1.jpg",
+        "addr": "서울특별시 강북구 4.19로 42 (수유동)"
+      },
+      {
+        "name": "서당골 수유본점",
+        "dist": 2117,
+        "image": "",
+        "addr": "서울특별시 강북구 한천로 1153 (수유동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "북한산우이",
+        "lines": [
+          "우이신설선"
+        ],
+        "dist": 314,
+        "walkMin": 5
+      },
+      "stops": [
+        {
+          "name": "우이동",
+          "dist": 240,
+          "walkMin": 4
+        },
+        {
+          "name": "우이동차고지종점",
+          "dist": 269,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "교통광장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 158,
+          "fee": "기본 5분 200원 · 추가 5분 200원 · 1일 10,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-944-3025",
+          "dist": 258,
+          "walkMin": 4
+        },
+        {
+          "name": "우이동",
+          "se": "공영",
+          "type": "노외",
+          "cap": 82,
+          "fee": "기본 5분 150원 · 추가 5분 150원 · 1일 10,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-944-3025",
+          "dist": 977,
+          "walkMin": 15
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "100724",
+    "name": "노섬브리아 야영장",
+    "type": "일반야영장",
+    "operator": "민간",
+    "lineIntro": "",
+    "intro": "",
+    "address": "강원특별자치도 횡성군 둔내면 청태산로154번길 220-40",
+    "region": "강원특별자치도",
+    "sigungu": "횡성군",
+    "lat": "37.5087582",
+    "lng": "128.2575596",
+    "tel": "",
+    "homepage": "http://northumbria.co.kr/",
+    "reserveUrl": "https://m.thankqcamping.com/resv/view.hbb?cseq=17656&chk=sns",
+    "image": "https://gocamping.or.kr/upload/camp/100724/thumb/thumb_720_0707Xyxum0XlvTuNL5jsU4Gh.jpg",
+    "facilities": "전기,무선인터넷,장작판매,온수,산책로",
+    "pet": "가능",
+    "brazier": "개별",
+    "theme": "일출명소,일몰명소,봄꽃여행,가을단풍명소,겨울눈꽃명소,걷기길",
+    "operPeriod": "봄,여름,가을,겨울",
+    "siteCounts": {
+      "general": 31,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "파쇄석,테크",
+    "location": "산,숲,계곡,호수",
+    "insurance": true,
+    "program": "염소 먹이주기(유료)",
+    "rental": "난방기구",
+    "nearbyFac": "계곡 물놀이,산책로",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": true,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "온라인실시간예약,현장",
+    "operDays": "평일+주말",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "둔내자연휴양림",
+        "dist": 1394,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/32/3457832_image2_1.png",
+        "addr": "강원특별자치도 횡성군 둔내면 청태산로154번길 334"
+      },
+      {
+        "name": "웰리힐리파크 워터플래닛",
+        "dist": 2046,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3535582_image2_1.png",
+        "addr": "강원특별자치도 횡성군 둔내면 고원로 451"
+      },
+      {
+        "name": "국순당 주향로",
+        "dist": 5810,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/33/3571733_image2_1.jpg",
+        "addr": "강원특별자치도 횡성군 둔내면 강변로 975"
+      },
+      {
+        "name": "휘닉스 평창 루지랜드",
+        "dist": 9653,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/70/3534070_image2_1.jpg",
+        "addr": "강원특별자치도 평창군 봉평면 태기로 174"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "웰리반점",
+        "dist": 1944,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/76/2875776_image2_1.jpg",
+        "addr": "강원특별자치도 횡성군 고원로 429"
+      },
+      {
+        "name": "해내리식당",
+        "dist": 2064,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/80/2875980_image2_1.jpg",
+        "addr": "강원특별자치도 횡성군 둔내면 고원로412번길 6"
+      },
+      {
+        "name": "하누성 횡성본점",
+        "dist": 2716,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/61/2875961_image2_1.jpg",
+        "addr": "강원특별자치도 횡성군 고원로 215"
+      },
+      {
+        "name": "둔내역한우 본관",
+        "dist": 3418,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2875654_image2_1.jpeg",
+        "addr": "강원특별자치도 횡성군 둔내면 고원로 117"
+      },
+      {
+        "name": "평창보타닉가든",
+        "dist": 3455,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/44/2795444_image2_1.jpg",
+        "addr": "강원특별자치도 평창군 방림면 고원로 63"
+      }
+    ]
+  },
+  {
+    "contentId": "102104",
+    "name": "경상북도교육청 영주소백산오토캠핑장",
+    "type": "자동차야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "",
+    "address": "경상북도 영주시 부석면 영부로 1018, 부석북부초등학교남대분교장",
+    "region": "경상북도",
+    "sigungu": "영주시",
+    "lat": "37.0464387557425",
+    "lng": "128.655521259623",
+    "tel": "",
+    "homepage": "https://www.gbe.kr/sobaeksancamping/main.do",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "",
+    "brazier": "",
+    "theme": "",
+    "operPeriod": "",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "마구령·고치령",
+        "dist": 4221,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/33/3060533_image2_1.jpg",
+        "addr": "경상북도 영주시 단산면 영단로"
+      },
+      {
+        "name": "선달산(봉화)",
+        "dist": 4870,
+        "image": "",
+        "addr": "경상북도 봉화군 물야면 오전리"
+      },
+      {
+        "name": "내리계곡",
+        "dist": 6968,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/56/3342156_image2_1.jpg",
+        "addr": "강원특별자치도 영월군 김삿갓면 내리계곡로"
+      },
+      {
+        "name": "선달산(영월)",
+        "dist": 7351,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/01/3342201_image2_1.jpg",
+        "addr": "강원특별자치도 영월군 김삿갓면 내리계곡로 1192-10"
+      },
+      {
+        "name": "오전약수탕",
+        "dist": 9183,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/96/3408396_image2_1.jpg",
+        "addr": "경상북도 봉화군 물야면 문수로 1601"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "부석사종점식당",
+        "dist": 6136,
+        "image": "",
+        "addr": "경상북도 영주시 부석면 부석사로 319"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "남대리 경로당",
+          "dist": 283,
+          "walkMin": 4
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "102332",
+    "name": "영남알프스팬션 야영장",
+    "type": "일반야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "",
+    "address": "경상남도 밀양시 산내면 얼음골로 76",
+    "region": "경상남도",
+    "sigungu": "밀양시",
+    "lat": "35.5822260204016",
+    "lng": "128.972394996468",
+    "tel": "",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "",
+    "brazier": "",
+    "theme": "",
+    "operPeriod": "",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "가지산도립공원(밀양)",
+        "dist": 747,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/3573038_image2_1.jpg",
+        "addr": "경상남도 밀양시 산내면"
+      },
+      {
+        "name": "영남알프스 얼음골케이블카",
+        "dist": 1300,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/14/3521114_image2_1.jpg",
+        "addr": "경상남도 밀양시 산내면 얼음골로 241"
+      },
+      {
+        "name": "사자평 고원습지 (영남알프스 사자평억새길 힐링트레킹)",
+        "dist": 1300,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/52/3337152_image2_1.jpg",
+        "addr": "경상남도 밀양시 산내면 얼음골로 241"
+      },
+      {
+        "name": "천황산",
+        "dist": 2733,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/11/3337611_image2_1.jpg",
+        "addr": "경상남도 밀양시 단장면"
+      },
+      {
+        "name": "철구소계곡",
+        "dist": 5298,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/89/3564989_image2_1.jpg",
+        "addr": "울산광역시 울주군 상북면 이천리"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "산돼지마을",
+        "dist": 5928,
+        "image": "",
+        "addr": "울산광역시 울주군 상북면 배내로 1116"
+      },
+      {
+        "name": "베네치아",
+        "dist": 6963,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/13/1983713_image2_1.jpg",
+        "addr": "울산광역시 울주군 상북면 배내로 950"
+      },
+      {
+        "name": "토르첼로",
+        "dist": 7091,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/00/2848800_image2_1.jpg",
+        "addr": "울산광역시 울주군 배내로 950"
+      },
+      {
+        "name": "사자평명물식당",
+        "dist": 7777,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/31/2795031_image2_1.jpg",
+        "addr": "경상남도 밀양시 단장면 바드리길 8"
+      },
+      {
+        "name": "더 스톤",
+        "dist": 8882,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/78/2848678_image2_1.jpg",
+        "addr": "울산광역시 울주군 상북면 소야정길 115"
+      }
+    ],
+    "venuePhoto": {
+      "image": "http://tong.visitkorea.or.kr/cms/resource/38/3573038_image2_1.jpg",
+      "name": "가지산도립공원(밀양)",
+      "dist": 747
+    },
+    "transit": {
+      "stops": [
+        {
+          "name": "신명",
+          "dist": 387,
+          "walkMin": 6
+        }
+      ],
+      "parking": [
+        {
+          "name": "얼음골주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 426,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 816,
+          "walkMin": 12
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "102402",
+    "name": "인천소공원 글램핑장",
+    "type": "일반야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "",
+    "address": "인천광역시 남동구 인주대로 1004 (장수동)",
+    "region": "인천광역시",
+    "sigungu": "남동구",
+    "lat": "37.4454714432126",
+    "lng": "126.749928747116",
+    "tel": "",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "",
+    "brazier": "",
+    "theme": "",
+    "operPeriod": "",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "온동물체험농장",
+        "dist": 3642,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/57/3514757_image2_1.jpg",
+        "addr": "경기도 시흥시 다지골길 31 (방산동)"
+      },
+      {
+        "name": "시흥시청소년수련관",
+        "dist": 4221,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/21/3452721_image2_1.jpg",
+        "addr": "경기도 시흥시 은행로 179 (대야동)"
+      },
+      {
+        "name": "은계2어울림센터",
+        "dist": 4398,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/01/3451101_image2_1.jpg",
+        "addr": "경기도 시흥시 수인로3247번길 33 (은행동)"
+      },
+      {
+        "name": "흔들전망대",
+        "dist": 6896,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/32/3527032_image2_1.jpg",
+        "addr": "경기도 시흥시 섬말길 94 (장곡동)"
+      },
+      {
+        "name": "도덕산공원",
+        "dist": 9957,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/00/3527200_image2_1.jpg",
+        "addr": "경기도 광명시 광명동"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "미소로",
+        "dist": 1670,
+        "image": "",
+        "addr": "인천광역시 남동구 백범로 109"
+      },
+      {
+        "name": "고연",
+        "dist": 1810,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/45/2747845_image2_1.jpeg",
+        "addr": "경기도 시흥시 수인로3488번길 13-10 (신천동)"
+      },
+      {
+        "name": "고구려짬뽕집",
+        "dist": 2218,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/75/2830575_image2_1.jpeg",
+        "addr": "경기도 시흥시 수인로 3472-22 (신천동)"
+      },
+      {
+        "name": "백년짬뽕미찬",
+        "dist": 2481,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/97/2838297_image2_1.jpg",
+        "addr": "경기도 시흥시 서해안로 1363 (신천동)"
+      },
+      {
+        "name": "옹기꽃게장",
+        "dist": 2748,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/74/2837074_image2_1.jpg",
+        "addr": "인천광역시 남동구 도림북로16번길 31 (도림동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "인천대공원",
+        "lines": [
+          "인천지하철 2호선"
+        ],
+        "dist": 433,
+        "walkMin": 6
+      },
+      "stops": [
+        {
+          "name": "서창동화원",
+          "dist": 284,
+          "walkMin": 4
+        },
+        {
+          "name": "장수교(서창동입구)",
+          "dist": 294,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "장수3호",
+          "se": "공영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "032-460-0530",
+          "dist": 689,
+          "walkMin": 10
+        },
+        {
+          "name": "장수3호",
+          "se": "공영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "032-460-0530",
+          "dist": 689,
+          "walkMin": 10
+        },
+        {
+          "name": "장수2호",
+          "se": "공영",
+          "type": "노외",
+          "cap": 25,
+          "fee": "기본 30분 400원 · 추가 15분 200원 · 1일 4,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "032-460-0530",
+          "dist": 698,
+          "walkMin": 10
+        }
+      ]
+    }
+  },
+  {
+    "contentId": "102403",
+    "name": "라온제나 글램핑",
+    "type": "일반야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "",
+    "address": "충청남도 아산시 영인면 토정샘로 199",
+    "region": "충청남도",
+    "sigungu": "아산시",
+    "lat": "36.874228512219",
+    "lng": "126.984698411741",
+    "tel": "",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "",
+    "brazier": "",
+    "theme": "",
+    "operPeriod": "",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-01",
+    "nearbySpots": [
+      {
+        "name": "아산 이충무공묘",
+        "dist": 3217,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/78/3337578_image2_1.jpg",
+        "addr": "충청남도 아산시 음봉면 고룡산로 12-38"
+      },
+      {
+        "name": "여민루",
+        "dist": 3584,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/03/3568703_image2_1.jpg",
+        "addr": "충청남도 아산시 영인면 여민루길 20"
+      },
+      {
+        "name": "아산 윤보선 대통령 생가",
+        "dist": 3961,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/92/3337492_image2_1.jpg",
+        "addr": "충청남도 아산시 둔포면 해위길52번길 29"
+      },
+      {
+        "name": "아산만방조제",
+        "dist": 6933,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/14/3048814_image2_1.JPG",
+        "addr": "충청남도 아산시 인주면 공세리"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "영인산마루",
+        "dist": 3290,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2735030_image2_1.jpg",
+        "addr": "충청남도 아산시 영인면 아산온천로 16-8"
+      },
+      {
+        "name": "신정골해장국 본점",
+        "dist": 3852,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/84/2861384_image2_1.jpg",
+        "addr": "충청남도 아산시 음봉면로 257"
+      },
+      {
+        "name": "논두렁민물매운탕",
+        "dist": 4867,
+        "image": "",
+        "addr": "충청남도 아산시 음봉면 음봉로 150"
+      },
+      {
+        "name": "쌍둥이네 매운탕",
+        "dist": 5298,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2740554_image2_1.jpg",
+        "addr": "충청남도 아산시 음봉면 연암율금로 155"
+      },
+      {
+        "name": "놀다가개",
+        "dist": 9052,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/52/2776952_image2_1.jpg",
+        "addr": "경기도 평택시 팽성읍 두정3길 47"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "성내2리 안골입구",
+          "dist": 348,
+          "walkMin": 5
+        },
+        {
+          "name": "안골마을회관",
+          "dist": 442,
+          "walkMin": 7
+        }
+      ]
+    }
+  },
+  {
     "contentId": "991",
     "name": "리앤파크",
     "type": "일반야영장",
@@ -24443,141 +26137,6 @@
     }
   },
   {
-    "contentId": "427",
-    "name": "그날카라반",
-    "type": "일반야영장",
-    "operator": "민간",
-    "lineIntro": "그날카라반에서 사랑하는 사람들과 아름다운 그날을 보내자.",
-    "intro": "그날카라반은 무주계곡이 내려다보이는 산자락에 위치한 곳으로 펜션과 함께 운영되는 캠핑장이다. 16,000㎡의 부지에 카라반 7대와 펜션 6동으로 이루어져 있다. 카라반을 비롯한 객실마다 캠핑의 꽃, 바비큐 파티가 가능한데 단독 바비큐라 다른 일행과 부딪칠 일 없이 편하게 이용 가능하다. 그리고 천막이 쳐져 있어 우천 시에도 이용에 지장이 없다. 숯, 그릴은 대여요금을 받는데 인원수에 따라 요금이 달라진다.     카라반은 내부가 넓은 편이고 특히 침대가 넓어 편안한 잠자리를 제공한다. 화장실은 깔끔하고 온수가 잘 나오며 샴푸, 린스, 비누 등 웬만한 욕실용품이 전부 비치되어 있다. 주방에도 취사도구와 주방용품이 갖춰져 있어 요리에 편의성을 더했다. 카라반 앞으로 잘 정돈된 연둣빛의 잔디밭이 펼쳐져있어 아이들이 뛰어놀기 좋다.     한적한 여유가 지루하다면 주변관광지로 가보자. 머루와인동굴, 반디랜드, 태권도원전망대, 덕유산, 적상산, 칠연 폭포, 용추폭포 등이 인근에 있다.",
-    "address": "전북특별자치도 무주군 설천면 심곡리 651 ",
-    "region": "전북특별자치도",
-    "sigungu": "무주군",
-    "lat": "35.9112945120255",
-    "lng": "127.754966447072",
-    "tel": "010-4488-5119",
-    "homepage": "",
-    "reserveUrl": "",
-    "image": "https://gocamping.or.kr/upload/camp/427/thumb/thumb_720_7263zxDezmCUwyW9ofK674VF.jpg",
-    "facilities": "물놀이장",
-    "pet": "불가능",
-    "brazier": "불가",
-    "theme": "스키,가을단풍명소,겨울눈꽃명소",
-    "operPeriod": "봄,여름,가을",
-    "siteCounts": {
-      "general": 0,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 7
-    },
-    "toilets": 1,
-    "showers": 1,
-    "glampFacilities": "",
-    "caravanFacilities": "침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실",
-    "siteBottom": "",
-    "location": "산",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "계곡 물놀이",
-    "feature": "무주계곡이 내려다 보이는 산자락에 있어서 전망이 좋고 한적해서 여유가 느껴지는 곳이다.",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": false,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 7,
-      "water": 0,
-      "sand": 0,
-      "sensor": 7
-    },
-    "reserveType": "전화",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-10-08",
-    "nearbySpots": [
-      {
-        "name": "파회계곡",
-        "dist": 1877,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/52/3378352_image2_1.JPG",
-        "addr": "전북특별자치도 무주군 설천면 심곡리"
-      },
-      {
-        "name": "무주 삼공리 반송",
-        "dist": 1975,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/40/3550340_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 설천면 삼공리 산31"
-      },
-      {
-        "name": "구천동계곡",
-        "dist": 2138,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/75/3536275_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 설천면 구천동1로 159"
-      },
-      {
-        "name": "덕유산국립공원(본소,적상분소)",
-        "dist": 2142,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/44/3533344_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 설천면 구천동1로 159"
-      },
-      {
-        "name": "무주구천동 월하탄 계곡",
-        "dist": 3036,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/63/3351263_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 설천면 삼공리"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "산들애",
-        "dist": 411,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/52/2855352_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 만선1로 94"
-      },
-      {
-        "name": "예촌본가",
-        "dist": 443,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/2796839_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 설천면 만선1로 90"
-      },
-      {
-        "name": "무주뚝배기",
-        "dist": 472,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/35/2855335_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 관동길 7"
-      },
-      {
-        "name": "무주농원",
-        "dist": 702,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/03/2837203_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 구천동로 1053"
-      },
-      {
-        "name": "캠브런치",
-        "dist": 1361,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/44/2905144_image2_1.jpg",
-        "addr": "전북특별자치도 무주군 구천동로 1262-17"
-      }
-    ],
-    "transit": {
-      "stops": [
-        {
-          "name": "배방(리조트)",
-          "dist": 413,
-          "walkMin": 6
-        },
-        {
-          "name": "외배방",
-          "dist": 769,
-          "walkMin": 11
-        }
-      ]
-    }
-  },
-  {
     "contentId": "7069",
     "name": "캠프 안단테",
     "type": "자동차야영장",
@@ -32312,180 +33871,6 @@
     ]
   },
   {
-    "contentId": "102300",
-    "name": "김녕해수욕장 야영장",
-    "type": "일반야영장",
-    "operator": "",
-    "lineIntro": "",
-    "intro": "",
-    "address": "제주특별자치도 제주시 구좌읍 김녕리 497-4",
-    "region": "제주특별자치도",
-    "sigungu": "제주시",
-    "lat": "33.5570245950247",
-    "lng": "126.759880601197",
-    "tel": "",
-    "homepage": "",
-    "reserveUrl": "",
-    "image": "https://tong.visitkorea.or.kr/cms2/website/43/3364043.jpg",
-    "facilities": "",
-    "pet": "",
-    "brazier": "",
-    "theme": "",
-    "operPeriod": "",
-    "siteCounts": {
-      "general": 0,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 0,
-    "showers": 0,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "",
-    "location": "",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": false,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 0,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "",
-    "operDays": "",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-09-14",
-    "nearbySpots": [
-      {
-        "name": "금룡사(제주)",
-        "dist": 653,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/35/3408135_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 김녕로 148-11"
-      },
-      {
-        "name": "해맞이해안로",
-        "dist": 1692,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/89/3555389_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 김녕리"
-      },
-      {
-        "name": "김녕항",
-        "dist": 1767,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/58/3555158_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 김녕항1길 50-13"
-      },
-      {
-        "name": "김녕미로공원",
-        "dist": 2539,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/69/3556269_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 만장굴길 122"
-      },
-      {
-        "name": "월정리해안도로",
-        "dist": 3117,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/02/3553602_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 월정리 652-4"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "쪼끌락",
-        "dist": 416,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/53/2851553_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 김녕로21길 21"
-      },
-      {
-        "name": "김녕오라이",
-        "dist": 416,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/84/2851684_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 김녕로21길 21"
-      },
-      {
-        "name": "김녕에사는김영훈",
-        "dist": 1240,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/68/2871968_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 김녕로6길 2"
-      },
-      {
-        "name": "월정리 달이뜨는식탁 (달이뜨는식탁)",
-        "dist": 2782,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/28/2785328_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 월정1길 14"
-      },
-      {
-        "name": "카페모알보알 제주점",
-        "dist": 2852,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/63/2783163_image2_1.jpg",
-        "addr": "제주특별자치도 제주시 구좌읍 구좌해안로 141"
-      }
-    ],
-    "photoSource": "한국관광공사 포토코리아 · 촬영 이정수",
-    "transit": {
-      "stops": [
-        {
-          "name": "김녕해수욕장",
-          "dist": 108,
-          "walkMin": 2
-        },
-        {
-          "name": "동성동[북]",
-          "dist": 427,
-          "walkMin": 6
-        }
-      ],
-      "parking": [
-        {
-          "name": "김녕리 492-1, 493-3",
-          "se": "공영",
-          "type": "노외",
-          "cap": 76,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 303,
-          "walkMin": 5
-        },
-        {
-          "name": "김녕리 1230",
-          "se": "공영",
-          "type": "노외",
-          "cap": 8,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 507,
-          "walkMin": 8
-        },
-        {
-          "name": "김녕리 1270-9",
-          "se": "공영",
-          "type": "노외",
-          "cap": 15,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 508,
-          "walkMin": 8
-        }
-      ]
-    }
-  },
-  {
     "contentId": "102307",
     "name": "청학동 계곡이 멋진 야영장(청계야)",
     "type": "자동차야영장",
@@ -38478,117 +39863,6 @@
     }
   },
   {
-    "contentId": "3394",
-    "name": "학암포자동차야영장",
-    "type": "자동차야영장",
-    "operator": "국립",
-    "lineIntro": "학암포 해변에 위치한 캠핑장",
-    "intro": "학암포 자동차야영장은 충남 태안군 원북면에 자리 잡고 있다. 태안군청을 기점으로 약 24km 거리에 있으며, 차량을 이용해 서해로, 원이로, 옥파로를 차례로 거치면 닿는다. 도착까지 소요시간은 35분 남짓이다. 이곳은 학암포 해변에 조성해 여름 휴가철 해수욕과 함께 캠핑을 즐길 수 있다. 캠핑장에는 파쇄석으로 이뤄진 야영장 100면을 마련했다. 사이트 크기와 개수는 가로 3m 세로 4m 84면이다. 그 외 카라반, 트레일러 사이트 16면을 갖췄다. 카라반, 트레일러의 경우 이용료는 일반 야영장과 동일하다. 화로대, 전기를 이용할 수 있다. 캠핑장은 사계절 내내 운영하며, 예약은 온라인 실시간으로만 받는다. 매점은 7~8월 한시적으로 운영한다. 아울러 반려견은 동반 입장이 불가능하다.  캠핑장 인근에는 태안 신두리 해안사구, 솔향기길 등 여행지가 많아 연계관광이 손쉽다. 박속밀국낙지탕을 맛볼 수 있는 원풍식당도 있다.",
-    "address": "충청남도 태안군 원북면 옥파로 1152-37 ",
-    "region": "충청남도",
-    "sigungu": "태안군",
-    "lat": "36.8979948831707",
-    "lng": "126.207264666745",
-    "tel": "070-7601-4033",
-    "homepage": "https://reservation.knps.or.kr",
-    "reserveUrl": "https://reservation.knps.or.kr",
-    "image": "https://gocamping.or.kr/upload/camp/3394/thumb/thumb_720_8481tlbPw77QO0qbTgrddZya.jpg",
-    "facilities": "전기,온수,운동시설",
-    "pet": "불가능",
-    "brazier": "개별",
-    "theme": "여름물놀이",
-    "operPeriod": "봄,여름,가을,겨울",
-    "siteCounts": {
-      "general": 0,
-      "auto": 86,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 4,
-    "showers": 2,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "파쇄석",
-    "location": "해변",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "해수욕",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 1,
-    "siteSize": "3×4m",
-    "trailerOk": true,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 51,
-      "water": 4,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-08-31",
-    "nearbySpots": [
-      {
-        "name": "[태안 해변길] 1코스 바라길",
-        "dist": 206,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/36/3558536_image2_1.jpg",
-        "addr": "충청남도 태안군 원북면 황촌리"
-      },
-      {
-        "name": "학암포해수욕장",
-        "dist": 295,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/45/3340745_image2_1.jpg",
-        "addr": "충청남도 태안군 원북면 옥파로 1163-27"
-      },
-      {
-        "name": "학암포선착장",
-        "dist": 464,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3450842_image2_1.png",
-        "addr": "충청남도 태안군 원북면 방갈리 515-241"
-      },
-      {
-        "name": "구례포해수욕장",
-        "dist": 1571,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/17/3055617_image2_1.jpg",
-        "addr": "충청남도 태안군 원북면 황촌리"
-      },
-      {
-        "name": "먼동해수욕장",
-        "dist": 2376,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/45/3450845_image2_1.jpg",
-        "addr": "충청남도 태안군 원북면 구례포길 47-508"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "이원식당",
-        "dist": 7124,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/06/579606_image2_1.jpg",
-        "addr": "충청남도 태안군 이원면 원이로 1539"
-      }
-    ],
-    "transit": {
-      "stops": [
-        {
-          "name": "학암포",
-          "dist": 153,
-          "walkMin": 2
-        },
-        {
-          "name": "방갈2리.관리공단",
-          "dist": 190,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "contentId": "102156",
     "name": "마루벌캠핑장",
     "type": "일반야영장",
@@ -41977,155 +43251,6 @@
           "tel": "054-779-6531",
           "dist": 1255,
           "walkMin": 19
-        }
-      ]
-    }
-  },
-  {
-    "contentId": "102332",
-    "name": "영남알프스팬션 야영장",
-    "type": "일반야영장",
-    "operator": "",
-    "lineIntro": "",
-    "intro": "",
-    "address": "경상남도 밀양시 산내면 얼음골로 76",
-    "region": "경상남도",
-    "sigungu": "밀양시",
-    "lat": "35.5822260204016",
-    "lng": "128.972394996468",
-    "tel": "",
-    "homepage": "",
-    "reserveUrl": "",
-    "image": "",
-    "facilities": "",
-    "pet": "",
-    "brazier": "",
-    "theme": "",
-    "operPeriod": "",
-    "siteCounts": {
-      "general": 0,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 0,
-    "showers": 0,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "",
-    "location": "",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": false,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 0,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "",
-    "operDays": "",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-08-24",
-    "nearbySpots": [
-      {
-        "name": "가지산도립공원(밀양)",
-        "dist": 747,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/38/3573038_image2_1.jpg",
-        "addr": "경상남도 밀양시 산내면"
-      },
-      {
-        "name": "영남알프스 얼음골케이블카",
-        "dist": 1300,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/14/3521114_image2_1.jpg",
-        "addr": "경상남도 밀양시 산내면 얼음골로 241"
-      },
-      {
-        "name": "사자평 고원습지 (영남알프스 사자평억새길 힐링트레킹)",
-        "dist": 1300,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/52/3337152_image2_1.jpg",
-        "addr": "경상남도 밀양시 산내면 얼음골로 241"
-      },
-      {
-        "name": "천황산",
-        "dist": 2733,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/11/3337611_image2_1.jpg",
-        "addr": "경상남도 밀양시 단장면"
-      },
-      {
-        "name": "철구소계곡",
-        "dist": 5298,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/89/3564989_image2_1.jpg",
-        "addr": "울산광역시 울주군 상북면 이천리"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "산돼지마을",
-        "dist": 5928,
-        "image": "",
-        "addr": "울산광역시 울주군 상북면 배내로 1116"
-      },
-      {
-        "name": "베네치아",
-        "dist": 6963,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/13/1983713_image2_1.jpg",
-        "addr": "울산광역시 울주군 상북면 배내로 950"
-      },
-      {
-        "name": "토르첼로",
-        "dist": 7091,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/00/2848800_image2_1.jpg",
-        "addr": "울산광역시 울주군 배내로 950"
-      },
-      {
-        "name": "사자평명물식당",
-        "dist": 7777,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/31/2795031_image2_1.jpg",
-        "addr": "경상남도 밀양시 단장면 바드리길 8"
-      },
-      {
-        "name": "더 스톤",
-        "dist": 8882,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/78/2848678_image2_1.jpg",
-        "addr": "울산광역시 울주군 상북면 소야정길 115"
-      }
-    ],
-    "venuePhoto": {
-      "image": "http://tong.visitkorea.or.kr/cms/resource/38/3573038_image2_1.jpg",
-      "name": "가지산도립공원(밀양)",
-      "dist": 747
-    },
-    "transit": {
-      "stops": [
-        {
-          "name": "신명",
-          "dist": 387,
-          "walkMin": 6
-        }
-      ],
-      "parking": [
-        {
-          "name": "얼음골주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 426,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 816,
-          "walkMin": 12
         }
       ]
     }
@@ -80163,184 +81288,6 @@
           "name": "백양2리종점",
           "dist": 782,
           "walkMin": 12
-        }
-      ]
-    }
-  },
-  {
-    "contentId": "102268",
-    "name": "기사문해수욕장 야영장",
-    "type": "일반야영장",
-    "operator": "",
-    "lineIntro": "",
-    "intro": "",
-    "address": "강원특별자치도 양양군 현북면 기사문길 8",
-    "region": "강원특별자치도",
-    "sigungu": "양양군",
-    "lat": "38.0056010314813",
-    "lng": "128.730838061354",
-    "tel": "",
-    "homepage": "",
-    "reserveUrl": "",
-    "image": "",
-    "facilities": "",
-    "pet": "",
-    "brazier": "",
-    "theme": "",
-    "operPeriod": "",
-    "siteCounts": {
-      "general": 20,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 0,
-    "showers": 0,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "",
-    "location": "",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "",
-    "feature": "2026.07.10 ~ 2026.08.25 특례기준에 따른 한시적 야영장",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": false,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 0,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "",
-    "operDays": "",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-07-08",
-    "nearbySpots": [
-      {
-        "name": "기사문항",
-        "dist": 40,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/76/3393976_image2_1.JPG",
-        "addr": "강원특별자치도 양양군 현북면 기사문길 8"
-      },
-      {
-        "name": "기사문마을",
-        "dist": 464,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/93/3076893_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 현북면 기사문리"
-      },
-      {
-        "name": "잔교리해변",
-        "dist": 777,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/37/3387537_image2_1.JPG",
-        "addr": "강원특별자치도 양양군 현북면 쟁기동길 78-1"
-      },
-      {
-        "name": "38평화마을",
-        "dist": 777,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/85/3387485_image2_1.JPG",
-        "addr": "강원특별자치도 양양군 현북면 쟁기동길 78-1"
-      },
-      {
-        "name": "하조대 무인등대",
-        "dist": 1758,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/12/3511712_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 현북면 조준길 99"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "하조대반점",
-        "dist": 1595,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/71/2892471_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 하조대1길 46"
-      },
-      {
-        "name": "하조맛식당",
-        "dist": 1707,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/89/2892489_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 하륜길 8"
-      },
-      {
-        "name": "웨이브웍스",
-        "dist": 4276,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/54/3428154_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 현남면 인구중앙길 110"
-      },
-      {
-        "name": "플리즈웨잇",
-        "dist": 4942,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3041839_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 현남면 인구길 28-23"
-      },
-      {
-        "name": "달래촌",
-        "dist": 9008,
-        "image": "",
-        "addr": "강원특별자치도 양양군 현남면 화상천로 634"
-      }
-    ],
-    "venuePhoto": {
-      "image": "http://tong.visitkorea.or.kr/cms/resource/76/3393976_image2_1.JPG",
-      "name": "기사문항",
-      "dist": 40
-    },
-    "transit": {
-      "stops": [
-        {
-          "name": "38선휴게소",
-          "dist": 78,
-          "walkMin": 1
-        },
-        {
-          "name": "잔교리",
-          "dist": 151,
-          "walkMin": 2
-        }
-      ],
-      "parking": [
-        {
-          "name": "기사문해수욕장주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 84,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-670-2741",
-          "dist": 36,
-          "walkMin": 1
-        },
-        {
-          "name": "기사문해변 전용 노외주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 49,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-670-2741",
-          "dist": 95,
-          "walkMin": 1
-        },
-        {
-          "name": "기사문항주차장",
-          "se": "공영",
-          "type": "노상",
-          "cap": 33,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-670-2741",
-          "dist": 231,
-          "walkMin": 3
         }
       ]
     }
@@ -137634,112 +138581,6 @@
     }
   },
   {
-    "contentId": "102104",
-    "name": "경상북도교육청 영주소백산오토캠핑장",
-    "type": "자동차야영장",
-    "operator": "",
-    "lineIntro": "",
-    "intro": "",
-    "address": "경상북도 영주시 부석면 영부로 1018, 부석북부초등학교남대분교장",
-    "region": "경상북도",
-    "sigungu": "영주시",
-    "lat": "37.0464387557425",
-    "lng": "128.655521259623",
-    "tel": "",
-    "homepage": "https://www.gbe.kr/sobaeksancamping/main.do",
-    "reserveUrl": "",
-    "image": "",
-    "facilities": "",
-    "pet": "",
-    "brazier": "",
-    "theme": "",
-    "operPeriod": "",
-    "siteCounts": {
-      "general": 0,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 0,
-    "showers": 0,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "",
-    "location": "",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": false,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 0,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "",
-    "operDays": "",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-04-14",
-    "nearbySpots": [
-      {
-        "name": "마구령·고치령",
-        "dist": 4221,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/33/3060533_image2_1.jpg",
-        "addr": "경상북도 영주시 단산면 영단로"
-      },
-      {
-        "name": "선달산(봉화)",
-        "dist": 4870,
-        "image": "",
-        "addr": "경상북도 봉화군 물야면 오전리"
-      },
-      {
-        "name": "내리계곡",
-        "dist": 6968,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/56/3342156_image2_1.jpg",
-        "addr": "강원특별자치도 영월군 김삿갓면 내리계곡로"
-      },
-      {
-        "name": "선달산(영월)",
-        "dist": 7351,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/01/3342201_image2_1.jpg",
-        "addr": "강원특별자치도 영월군 김삿갓면 내리계곡로 1192-10"
-      },
-      {
-        "name": "오전약수탕",
-        "dist": 9183,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/96/3408396_image2_1.jpg",
-        "addr": "경상북도 봉화군 물야면 문수로 1601"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "부석사종점식당",
-        "dist": 6136,
-        "image": "",
-        "addr": "경상북도 영주시 부석면 부석사로 319"
-      }
-    ],
-    "transit": {
-      "stops": [
-        {
-          "name": "남대리 경로당",
-          "dist": 283,
-          "walkMin": 4
-        }
-      ]
-    }
-  },
-  {
     "contentId": "7599",
     "name": "텐잘남파크",
     "type": "자동차야영장",
@@ -141699,155 +142540,6 @@
     }
   },
   {
-    "contentId": "7851",
-    "name": "다그린 캠핑장",
-    "type": "일반야영장",
-    "operator": "민간",
-    "lineIntro": "",
-    "intro": "강원도 영월군 주천면 판운리에 소재하며 평창강맑은물과 청정환경속에 판운섶다리가 있어 체험과 보보스캇캠핑장 메타스퀘어길을 이용 가능한 캠핑장",
-    "address": "강원특별자치도 영월군 주천면 미다리길 58",
-    "region": "강원특별자치도",
-    "sigungu": "영월군",
-    "lat": "37.2915378",
-    "lng": "128.3265636",
-    "tel": "010-5123-0156",
-    "homepage": "http://www.pcamp.kr/",
-    "reserveUrl": "",
-    "image": "https://gocamping.or.kr/upload/camp/7851/thumb/thumb_720_0848csJyEQpD9d94GALE7Kzo.jpg",
-    "facilities": "전기,무선인터넷,장작판매,온수,트렘폴린,물놀이장,운동시설",
-    "pet": "가능(소형견)",
-    "brazier": "개별",
-    "theme": "가을단풍명소,겨울눈꽃명소",
-    "operPeriod": "봄,여름,가을,겨울",
-    "siteCounts": {
-      "general": 30,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 1,
-    "showers": 1,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "파쇄석",
-    "location": "강",
-    "insurance": true,
-    "program": "",
-    "rental": "릴선,화로대",
-    "nearbyFac": "어린이놀이시설",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": true,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 15,
-      "water": 1,
-      "sand": 5,
-      "sensor": 3
-    },
-    "reserveType": "전화,온라인실시간예약",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-04-03",
-    "nearbySpots": [
-      {
-        "name": "영월 섶다리 마을",
-        "dist": 2121,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/40/3532240_image2_1.jpg",
-        "addr": "강원특별자치도 영월군 주천면 평창강로 262-7"
-      },
-      {
-        "name": "영월 술빛고을",
-        "dist": 5546,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/76/3375176_image2_1.JPG",
-        "addr": "강원특별자치도 영월군 주천면 주천로 103"
-      },
-      {
-        "name": "요선정·요선암",
-        "dist": 5781,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/46/2922046_image2_1.jpg",
-        "addr": "강원특별자치도 영월군 무릉도원면 도원운학로 13-39"
-      },
-      {
-        "name": "요선암 돌개구멍 (강원고생대 국가지질공원)",
-        "dist": 5785,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/60/2990960_image2_1.jpg",
-        "addr": "강원특별자치도 영월군 무릉도원면 도원운학로 13-39"
-      },
-      {
-        "name": "영월 무릉리 마애여래좌상",
-        "dist": 5785,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/94/3375994_image2_1.JPG",
-        "addr": "강원특별자치도 영월군 무릉도원면 도원운학로 13-39"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "한반도장수촌",
-        "dist": 6349,
-        "image": "",
-        "addr": "강원특별자치도 영월군 한반도면 서면장터로 335-1"
-      },
-      {
-        "name": "약수돌집",
-        "dist": 6944,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/76/2795976_image2_1.jpg",
-        "addr": "강원특별자치도 평창군 평창읍 평창강로 1110"
-      },
-      {
-        "name": "옹달샘",
-        "dist": 9203,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/87/2793587_image2_1.jpg",
-        "addr": "강원특별자치도 평창군 평창읍 평창강로 1423-3"
-      }
-    ],
-    "transit": {
-      "stops": [
-        {
-          "name": "판운",
-          "dist": 367,
-          "walkMin": 5
-        },
-        {
-          "name": "장충약수터",
-          "dist": 419,
-          "walkMin": 6
-        }
-      ],
-      "parking": [
-        {
-          "name": "판운쉼터 앞",
-          "se": "공영",
-          "type": "노외",
-          "cap": 8,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-370-2486",
-          "dist": 377,
-          "walkMin": 6
-        },
-        {
-          "name": "장충약수터 앞",
-          "se": "공영",
-          "type": "노외",
-          "cap": 15,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-370-2486",
-          "dist": 416,
-          "walkMin": 6
-        }
-      ]
-    }
-  },
-  {
     "contentId": "8080",
     "name": "평창하늘캠핑장",
     "type": "일반야영장",
@@ -144805,105 +145497,6 @@
           "name": "애련리",
           "dist": 707,
           "walkMin": 11
-        }
-      ]
-    }
-  },
-  {
-    "contentId": "2063",
-    "name": "한별마을 야영장",
-    "type": "일반야영장",
-    "operator": "민간",
-    "lineIntro": "",
-    "intro": "",
-    "address": "강원특별자치도 양양군 서면 영덕리 455",
-    "region": "강원특별자치도",
-    "sigungu": "양양군",
-    "lat": "37.9983725444967",
-    "lng": "128.539084139275",
-    "tel": "033-673-3808",
-    "homepage": "",
-    "reserveUrl": "",
-    "image": "https://gocamping.or.kr/upload/camp/2063/thumb/thumb_720_7720XjAre9q72EMNQFmPfPWc.jpg",
-    "facilities": "전기,무선인터넷,장작판매,온수,운동시설",
-    "pet": "불가능",
-    "brazier": "개별",
-    "theme": "여름물놀이,가을단풍명소",
-    "operPeriod": "봄,여름,가을",
-    "siteCounts": {
-      "general": 75,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 2,
-    "showers": 1,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "테크,자갈",
-    "location": "계곡",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "계곡 물놀이",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "2×3m",
-    "trailerOk": false,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 20,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "온라인실시간예약",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2026-03-20",
-    "nearbySpots": [
-      {
-        "name": "양양 에너지팜",
-        "dist": 2438,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/63/3387363_image2_1.JPG",
-        "addr": "강원특별자치도 양양군 서면 산얏골길 23-51"
-      },
-      {
-        "name": "미천골계곡",
-        "dist": 4068,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/17/3493217_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 서면 구룡령로"
-      },
-      {
-        "name": "공수전계곡",
-        "dist": 4414,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/05/3045905_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 서면 공수전리"
-      },
-      {
-        "name": "설피마을",
-        "dist": 4521,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3397222_image2_1.JPG",
-        "addr": "강원특별자치도 인제군 기린면 설피밭길 434"
-      },
-      {
-        "name": "불바라기약수터",
-        "dist": 8419,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/92/3544492_image2_1.jpg",
-        "addr": "강원특별자치도 양양군 서면 미천리"
-      }
-    ],
-    "nearbyFood": [],
-    "transit": {
-      "stops": [
-        {
-          "name": "서양양IC(미정차)",
-          "dist": 686,
-          "walkMin": 10
         }
       ]
     }
@@ -320480,127 +321073,6 @@
     }
   },
   {
-    "contentId": "7653",
-    "name": "방길낚시캠핑장",
-    "type": "일반야영장,카라반",
-    "operator": "민간",
-    "lineIntro": "방길저수지가 보이는 캠핑장&카라반",
-    "intro": "전주에서 옥정호 가는 길에 방길 리가 있고 마을 안쪽에 크지는 않지만 퍽이아 아름다운 방길저수지가 있다. 방길낚시 캠핑장은 바로 이곳 방길저수지 안쪽에 위치하고 있다. 호수변 끝자락이 캠핑장과 연결되어 있고 저수지로 흘러드는 물길이 캠핑장 중간을 지난다. 때문에 캠핑장에서 내다보이는 저수지와 주변산세가 일품이다. 이곳 캠핑장은 일반야영장구역과 카라반구역으로 나뉘어져 있다. 카라반은 저수지와 붙어 있어 야외 데크에 앉으면 호숫가 프라이빗 별장에 와 있는 양 만족스럽다.   ",
-    "address": "전북 임실군 신덕면 삼길1길 155-77",
-    "region": "전라북도",
-    "sigungu": "임실군",
-    "lat": "35.6822033",
-    "lng": "127.1321874",
-    "tel": "0507-1375-9057",
-    "homepage": "https://banggil.modoo.at/",
-    "reserveUrl": "https://naver.me/5eGZcszc",
-    "image": "https://gocamping.or.kr/upload/camp/7653/thumb/thumb_720_6526EBlFyAO3L7SamxpJm3YE.jpg",
-    "facilities": "전기,무선인터넷,장작판매,온수,운동시설",
-    "pet": "가능(소형견)",
-    "brazier": "개별",
-    "theme": "겨울눈꽃명소",
-    "operPeriod": "봄,여름,가을,겨울",
-    "siteCounts": {
-      "general": 10,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 4
-    },
-    "toilets": 0,
-    "showers": 0,
-    "glampFacilities": "",
-    "caravanFacilities": "침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실",
-    "siteBottom": "파쇄석,테크",
-    "location": "산,호수",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": true,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 0,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "전화,온라인실시간예약",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2024-11-21",
-    "nearbySpots": [
-      {
-        "name": "오봉산(완주)",
-        "dist": 4205,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/95/3562495_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 구이면 백여리 소모마을 일원"
-      },
-      {
-        "name": "아쿠아틱파크 아마존",
-        "dist": 4633,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/36/2828136_image2_1.png",
-        "addr": "전북특별자치도 완주군 구이면 항가리"
-      },
-      {
-        "name": "옥정호",
-        "dist": 5039,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/41/3372641_image2_1.jpg",
-        "addr": "전북특별자치도 임실군 운암면 마암리"
-      },
-      {
-        "name": "요산공원",
-        "dist": 5855,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/34/3536834_image2_1.jpg",
-        "addr": "전북특별자치도 임실군 운암면 입석1길 59"
-      },
-      {
-        "name": "학천서원",
-        "dist": 6079,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/06/3562406_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 구이면 상학길 50-8"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "헤일로92",
-        "dist": 1845,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/51/2902251_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 구이로 1082-28"
-      },
-      {
-        "name": "카페 리보키",
-        "dist": 5202,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/66/2855366_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 신뱅이길 60-7"
-      },
-      {
-        "name": "행복정거장 모악산점",
-        "dist": 5623,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/48/3572348_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 구이면 모악산길 95"
-      },
-      {
-        "name": "소야",
-        "dist": 5626,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/75/2837275_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 모악산길 78-4"
-      },
-      {
-        "name": "학래촌",
-        "dist": 5794,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/03/2851303_image2_1.jpg",
-        "addr": "전북특별자치도 완주군 구이면 구이로 1502-1"
-      }
-    ]
-  },
-  {
     "contentId": "18",
     "name": "제주 자연인 글램핑",
     "type": "일반야영장,글램핑",
@@ -401390,121 +401862,6 @@
         }
       ]
     }
-  },
-  {
-    "contentId": "100724",
-    "name": "노섬브리아 야영장",
-    "type": "자동차야영장",
-    "operator": "민간",
-    "lineIntro": "",
-    "intro": "",
-    "address": "강원 횡성군 둔내면 청태산로154번길 220-40",
-    "region": "강원도",
-    "sigungu": "횡성군",
-    "lat": "37.5087582",
-    "lng": "128.2575596",
-    "tel": "",
-    "homepage": "http://northumbria.co.kr/",
-    "reserveUrl": "",
-    "image": "https://gocamping.or.kr/upload/camp/100724/thumb/thumb_720_6953QvhV6cXE7GXHu5nbUmRm.jpg",
-    "facilities": "전기,무선인터넷,장작판매",
-    "pet": "불가능",
-    "brazier": "개별",
-    "theme": "봄꽃여행,가을단풍명소,겨울눈꽃명소",
-    "operPeriod": "봄,여름,가을,겨울",
-    "siteCounts": {
-      "general": 8,
-      "auto": 0,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 0,
-    "showers": 0,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "파쇄석,테크",
-    "location": "산",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "계곡 물놀이",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "",
-    "trailerOk": true,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 0,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "온라인실시간예약",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2024-02-13",
-    "nearbySpots": [
-      {
-        "name": "둔내자연휴양림",
-        "dist": 1394,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/32/3457832_image2_1.png",
-        "addr": "강원특별자치도 횡성군 둔내면 청태산로154번길 334"
-      },
-      {
-        "name": "웰리힐리파크 워터플래닛",
-        "dist": 2046,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3535582_image2_1.png",
-        "addr": "강원특별자치도 횡성군 둔내면 고원로 451"
-      },
-      {
-        "name": "국순당 주향로",
-        "dist": 5810,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/33/3571733_image2_1.jpg",
-        "addr": "강원특별자치도 횡성군 둔내면 강변로 975"
-      },
-      {
-        "name": "휘닉스 평창 루지랜드",
-        "dist": 9653,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/70/3534070_image2_1.jpg",
-        "addr": "강원특별자치도 평창군 봉평면 태기로 174"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "웰리반점",
-        "dist": 1944,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/76/2875776_image2_1.jpg",
-        "addr": "강원특별자치도 횡성군 고원로 429"
-      },
-      {
-        "name": "해내리식당",
-        "dist": 2064,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/80/2875980_image2_1.jpg",
-        "addr": "강원특별자치도 횡성군 둔내면 고원로412번길 6"
-      },
-      {
-        "name": "하누성 횡성본점",
-        "dist": 2716,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/61/2875961_image2_1.jpg",
-        "addr": "강원특별자치도 횡성군 고원로 215"
-      },
-      {
-        "name": "둔내역한우 본관",
-        "dist": 3418,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2875654_image2_1.jpeg",
-        "addr": "강원특별자치도 횡성군 둔내면 고원로 117"
-      },
-      {
-        "name": "평창보타닉가든",
-        "dist": 3455,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/44/2795444_image2_1.jpg",
-        "addr": "강원특별자치도 평창군 방림면 고원로 63"
-      }
-    ]
   },
   {
     "contentId": "100725",

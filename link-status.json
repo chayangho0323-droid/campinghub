@@ -8371,11 +8371,6 @@
   "status": 200,
   "checkedAt": "2026-12-12T11:23:33.307Z"
  },
- "https://www.instagram.com/camp9_2024": {
-  "state": "unknown",
-  "status": 429,
-  "checkedAt": "2026-12-12T11:23:33.307Z"
- },
  "https://www.camfit.co.kr/camp/62da03990cf909001f73705e": {
   "state": "ok",
   "status": 200,
@@ -14295,5 +14290,16 @@
   "state": "ok",
   "status": 200,
   "checkedAt": "2026-12-16T09:24:22.806Z"
+ },
+ "https://camp9.co.kr": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-17T01:47:35.131Z",
+  "final": "https://camp9.co.kr/"
+ },
+ "https://villamonte.kr/pet/main": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-17T01:47:35.131Z"
  }
 }

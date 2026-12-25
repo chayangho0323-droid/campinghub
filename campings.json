@@ -1,5 +1,266 @@
 [
   {
+    "contentId": "102418",
+    "name": "홍성솔바람테마파크",
+    "type": "일반야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "",
+    "address": "충청남도 홍성군 장곡면 무한로749번길 54",
+    "region": "충청남도",
+    "sigungu": "홍성군",
+    "lat": "36.480901241187",
+    "lng": "126.733872333453",
+    "tel": "",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "",
+    "brazier": "",
+    "theme": "",
+    "operPeriod": "",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-24",
+    "nearbySpots": [
+      {
+        "name": "홍성솔바람테마파크",
+        "dist": 3,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/37/4066037_image2_1.jpg",
+        "addr": "충청남도 홍성군 장곡면 무한로749번길 54"
+      },
+      {
+        "name": "이광륜묘",
+        "dist": 945,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/05/3091205_image2_1.jpg",
+        "addr": "충청남도 홍성군 장곡면 무한로865번길 29-58"
+      },
+      {
+        "name": "최치원선생유적지",
+        "dist": 5306,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/55/4132755_image2_1.jpg",
+        "addr": "충청남도 홍성군 장곡면 월계리"
+      },
+      {
+        "name": "고운식물원",
+        "dist": 5544,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/67/4075667_image2_1.jpg",
+        "addr": "충청남도 청양군 청양읍 식물원길 398-23"
+      },
+      {
+        "name": "청양 다락골 줄무덤 성지",
+        "dist": 5555,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/44/3027844_image2_1.jpg",
+        "addr": "충청남도 청양군 화성면 다락골길 78-6"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "예당큰집",
+        "dist": 1633,
+        "image": "",
+        "addr": "충청남도 홍성군 장곡면 무한로 957-24"
+      },
+      {
+        "name": "청양고덕갈비",
+        "dist": 3685,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/38/2849738_image2_1.jpg",
+        "addr": "충청남도 청양군 화성면 대청로 717"
+      },
+      {
+        "name": "작은농원",
+        "dist": 5393,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/16/2913516_image2_1.jpg",
+        "addr": "충청남도 청양군 중묵운곡로 51-60"
+      },
+      {
+        "name": "화성농협칠갑산청정한우타운",
+        "dist": 6268,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/35/2913535_image2_1.jpg",
+        "addr": "충청남도 청양군 록평용당로 775-1"
+      },
+      {
+        "name": "청양고추빵공장",
+        "dist": 6627,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/97/4151097_image2_1.jpg",
+        "addr": "충청남도 청양군 청양읍 문화예술로 185"
+      }
+    ],
+    "venuePhoto": {
+      "image": "https://tong.visitkorea.or.kr/cms/resource/37/4066037_image2_1.jpg",
+      "name": "홍성솔바람테마파크",
+      "dist": 3
+    }
+  },
+  {
+    "contentId": "102419",
+    "name": "대부도 더 오크 관광농원",
+    "type": "자동차야영장",
+    "operator": "",
+    "lineIntro": "",
+    "intro": "",
+    "address": "경기도 안산시 단원구 솔개바위산길 20-1 (대부동동)",
+    "region": "경기도",
+    "sigungu": "안산시",
+    "lat": "37.2512543951769",
+    "lng": "126.600616912254",
+    "tel": "",
+    "homepage": "",
+    "reserveUrl": "",
+    "image": "",
+    "facilities": "",
+    "pet": "",
+    "brazier": "",
+    "theme": "",
+    "operPeriod": "",
+    "siteCounts": {
+      "general": 0,
+      "auto": 0,
+      "glamp": 0,
+      "caravan": 0
+    },
+    "toilets": 0,
+    "showers": 0,
+    "glampFacilities": "",
+    "caravanFacilities": "",
+    "siteBottom": "",
+    "location": "",
+    "insurance": true,
+    "program": "",
+    "rental": "",
+    "nearbyFac": "",
+    "feature": "",
+    "tooltip": "",
+    "siteDistance": 0,
+    "siteSize": "",
+    "trailerOk": false,
+    "caravanOk": false,
+    "safety": {
+      "extinguisher": 0,
+      "water": 0,
+      "sand": 0,
+      "sensor": 0
+    },
+    "reserveType": "",
+    "operDays": "",
+    "event": "",
+    "status": "운영",
+    "offSeason": "",
+    "direction": "",
+    "updated": "2026-12-24",
+    "nearbySpots": [
+      {
+        "name": "대부도",
+        "dist": 1604,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/18/3489718_image2_1.jpg",
+        "addr": "경기도 안산시 단원구 대부황금로 1531"
+      },
+      {
+        "name": "대부도 방아머리 음식문화거리",
+        "dist": 1616,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/84/3042384_image2_1.JPG",
+        "addr": "경기도 안산시 단원구 대부중앙로 97-9 (대부북동)"
+      },
+      {
+        "name": "그랑꼬또 와이너리",
+        "dist": 1764,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/75/2947975_image2_1.jpeg",
+        "addr": "경기도 안산시 단원구 뻐꾹산길 107 (대부북동)"
+      },
+      {
+        "name": "동주염전",
+        "dist": 1965,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/19/3342719_image2_1.jpg",
+        "addr": "경기도 안산시 단원구 동주길 41 (대부동동)"
+      },
+      {
+        "name": "쌍계사(안산)",
+        "dist": 2378,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/50/3398250_image2_1.jpg",
+        "addr": "경기도 안산시 단원구 대부황금로 1171"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "할머니소머리국밥&속초코다리냉면",
+        "dist": 1097,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/36/2848336_image2_1.jpeg",
+        "addr": "경기도 안산시 단원구 대부황금로 848 (대부동동)"
+      },
+      {
+        "name": "26호까치할머니손칼국수",
+        "dist": 1421,
+        "image": "",
+        "addr": "경기도 안산시 단원구 대부황금로 805"
+      },
+      {
+        "name": "진짜원조소나무집",
+        "dist": 1809,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/45/2874645_image2_1.JPG",
+        "addr": "경기도 안산시 단원구 대부황금로 732 (대부동동)"
+      },
+      {
+        "name": "카르폰",
+        "dist": 1848,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/01/2862901_image2_1.JPG",
+        "addr": "경기도 안산시 단원구 까치섬길 50-40 (대부동동)"
+      },
+      {
+        "name": "대부옥수수찐빵",
+        "dist": 2127,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/18/2833518_image2_1.JPG",
+        "addr": "경기도 안산시 단원구 대선로 275 (대부북동)"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "대부동복지체육센터건너편",
+          "dist": 375,
+          "walkMin": 6
+        },
+        {
+          "name": "대부동복지체육센터",
+          "dist": 389,
+          "walkMin": 6
+        }
+      ]
+    }
+  },
+  {
     "contentId": "7805",
     "name": "죠스 단체 바베큐장&수영장",
     "type": "일반야영장",
@@ -376348,141 +376609,6 @@
           "name": "가라피리",
           "dist": 69,
           "walkMin": 1
-        }
-      ]
-    }
-  },
-  {
-    "contentId": "7172",
-    "name": "씨밀레자연관광농원",
-    "type": "자동차야영장",
-    "operator": "민간",
-    "lineIntro": "유유자적 여유만만 자연친화 캠핑장",
-    "intro": "씨밀레자연관광농원 캠핑장은 경기도 용인시 처인구 이동면 묵리 위치한 캠핑장으로 울창한 산림과 맑은 물이 흐르는 계곡에 접해있어 조용히 자기만의 시간을 즐기기에 좋은 캠핑장이다.    캠핑장은 넓은 통나무 원두막과 폭염을 피할 수 있는 그늘막 시설이 되어 있는 사이트가 특이하며 바닥은 파쇄석이다. 사이트 크기는 6m×10m 24면을 운영 중인 농원형태의 캠핑장이다. 여름에 수영장을 운영하며 공용시설은 모두 깨끗하고 전기, 와이파이 샤워시설이 잘 갖춰져 있으며 이용에 필요한 비품들도 잘 갖춰져 있다.    관리실은 매점과 같이 운영 중이며 캠핑에 필요한 여러 가지 물품들을 비치 판매중이다. 예약은 전화와 현장예약만 가능하다. 주위에 산책로 및 등산로와 연계하여 캠핑장을 이용할 수 있어 좋다. 소형견 출입이 가능한 캠핑장이다.",
-    "address": "경기 용인시 처인구 이동읍 이원로601번길 1-5",
-    "region": "경기도",
-    "sigungu": "용인시",
-    "lat": "37.1633605",
-    "lng": "127.2491161",
-    "tel": "010-8354-8645",
-    "homepage": "https://map.naver.com/p/entry/place/1668172134",
-    "reserveUrl": "",
-    "image": "https://gocamping.or.kr/upload/camp/7172/thumb/thumb_720_7697ugCBHfRGDWsteN7CWM3Z.jpg",
-    "facilities": "전기,무선인터넷,장작판매,온수,놀이터,운동시설",
-    "pet": "가능(소형견)",
-    "brazier": "개별",
-    "theme": "일출명소,일몰명소,낚시,봄꽃여행,여름물놀이,가을단풍명소,겨울눈꽃명소,걷기길",
-    "operPeriod": "봄,여름,가을,겨울",
-    "siteCounts": {
-      "general": 24,
-      "auto": 24,
-      "glamp": 0,
-      "caravan": 0
-    },
-    "toilets": 2,
-    "showers": 2,
-    "glampFacilities": "",
-    "caravanFacilities": "",
-    "siteBottom": "파쇄석",
-    "location": "산,숲,계곡",
-    "insurance": true,
-    "program": "",
-    "rental": "",
-    "nearbyFac": "계곡 물놀이,산책로,강/물놀이,어린이놀이시설",
-    "feature": "",
-    "tooltip": "",
-    "siteDistance": 0,
-    "siteSize": "6×10m",
-    "trailerOk": true,
-    "caravanOk": false,
-    "safety": {
-      "extinguisher": 13,
-      "water": 0,
-      "sand": 0,
-      "sensor": 0
-    },
-    "reserveType": "",
-    "operDays": "평일+주말",
-    "event": "",
-    "status": "운영",
-    "offSeason": "",
-    "direction": "",
-    "updated": "2024-04-11",
-    "nearbySpots": [
-      {
-        "name": "영농조합 장촌마을",
-        "dist": 306,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/65/3350165_image2_1.JPG",
-        "addr": "경기도 용인시 처인구 이동읍 이원로601번길 36"
-      },
-      {
-        "name": "석포숲공원",
-        "dist": 855,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/21/3559721_image2_1.jpg",
-        "addr": "경기도 용인시 처인구 이동읍 묵리"
-      },
-      {
-        "name": "용덕사",
-        "dist": 915,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/19/3559919_image2_1.jpg",
-        "addr": "경기도 용인시 처인구 이동읍 이원로 471-41"
-      },
-      {
-        "name": "안성 미리내마을",
-        "dist": 2892,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/16/3393816_image2_1.jpg",
-        "addr": "경기도 안성시 양성면 미산1길 2"
-      },
-      {
-        "name": "용덕저수지",
-        "dist": 3200,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3559922_image2_1.jpg",
-        "addr": "경기도 용인시 처인구 이동읍 묵리"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "묵리459",
-        "dist": 1040,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/98/2837498_image2_1.jpg",
-        "addr": "경기도 용인시 처인구 이동읍 이원로 484"
-      },
-      {
-        "name": "로스가든 CAFE&VINO",
-        "dist": 3696,
-        "image": "",
-        "addr": "경기도 안성시 양성면 미리내성지로 299-8"
-      },
-      {
-        "name": "물레방앗간",
-        "dist": 3839,
-        "image": "",
-        "addr": "경기도 안성시 양성면 미리내성지로 283"
-      },
-      {
-        "name": "메밀촌막국수",
-        "dist": 4378,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/81/2835981_image2_1.jpg",
-        "addr": "경기도 용인시 처인구 이동읍 화산로 27"
-      },
-      {
-        "name": "돌꽃",
-        "dist": 4389,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/80/2749480_image2_1.jpg",
-        "addr": "경기도 용인시 처인구 원삼면 이원로 1037-29"
-      }
-    ],
-    "transit": {
-      "stops": [
-        {
-          "name": "장촌",
-          "dist": 66,
-          "walkMin": 1
-        },
-        {
-          "name": "묵3리.자비정사",
-          "dist": 268,
-          "walkMin": 4
         }
       ]
     }

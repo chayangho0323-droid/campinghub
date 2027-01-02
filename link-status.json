@@ -60,13 +60,13 @@
  "http://okhwa.cbhuyang.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://okhwacamping.netfuhosting.com/n_camp/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://rahaglamping.com/": {
   "state": "ok",
@@ -99,7 +99,7 @@
  "https://pinetreecamp.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/GCJHsMEY": {
@@ -123,14 +123,13 @@
  "http://2000farmpark.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://camping.junggu.ulsan.kr/05_menu/01.php": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/v5/entry/place/32548388?c=14254529.5915240,4458701.3264397,11,0,0,0,dh": {
   "state": "ok",
@@ -146,7 +145,7 @@
  "http://www.cwpension.net/camping": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://Cafe.naver.com/you0841": {
@@ -169,7 +168,7 @@
  "http://xn--hy1b45clvm41ea69fd1fp2uruo5ne.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://almecsland.com/": {
@@ -192,7 +191,7 @@
  "http://siseol.dssiseol.or.kr/bisulsan/camp/online_List_all_t2.php": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/seolhacamp": {
   "state": "ok",
@@ -259,7 +258,7 @@
  "https://sinsudocamping.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://www.riverguide.go.kr/campingTour/areaCamp.do?RIVER_CD=RVRK&FAC_NO=1231": {
@@ -329,25 +328,25 @@
  "http://www.jumunjincamping.com/default/app/app_online.php?topmenu=3&submenu=2": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.jumunjincamping.com/default/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://sjrcamp.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.huyang.go.kr/main.action": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/moonlight_in_gokseong/": {
@@ -375,13 +374,13 @@
  "http://www.geumwonsan.or.kr/order/condition.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.geumwonsan.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/f-e/cafes/31756168/menus/0?viewType=L": {
@@ -392,7 +391,7 @@
  "http://me2.do/FhpNyW3i": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.naver.com/booking/3/bizes/650": {
   "state": "ok",
@@ -418,13 +417,13 @@
  "http://80sscamping.com/04_reservation/sub_02_1.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://80sscamping.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://cafe.naver.com/daljacamping.cafe": {
@@ -461,7 +460,7 @@
  "https://0539833737.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://www.hongcheon.go.kr/palbong": {
@@ -480,7 +479,7 @@
  "https://thepark12.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://cafe.naver.com/emoonriver": {
@@ -518,7 +517,7 @@
  "http://www.mjcamping.co.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/cnchidingplace": {
   "state": "ok",
@@ -528,13 +527,13 @@
  "http://lespia.net/?intro=OK": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://lespia.net": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://starluvdream.modoo.ro/": {
@@ -545,7 +544,7 @@
  "http://www.boricamp.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://wolmyeong612.cafe24.com/612/bbs/board.php?bo_table=booking&cp_code=#none": {
@@ -572,7 +571,7 @@
  "https://reservation.knps.or.kr/main.action": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/thesoupcamp": {
   "state": "ok",
@@ -583,7 +582,7 @@
  "https://gccamp.kr:59427/reservation/guide.htm": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://camfit.onelink.me/y0My/ac9au0g2": {
@@ -639,7 +638,7 @@
  "http://기산골캠핑장.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/dscampv": {
@@ -656,7 +655,7 @@
  "http://dscamp.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/rupani?viewType=pc": {
@@ -693,23 +692,23 @@
  "http://galgisanpensioncamp.com/stdzn/page.do?request=goMainPage&bizCode=P201410001": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://galgisanpensioncamp.com/stdzn/page.do?request=goReservePage&bizCode=P201410001&strMenuId=TMP1100": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.집다리골.kr/reservation/reserve.jsp": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.집다리골.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://blog.naver.com/lamaryu": {
@@ -764,7 +763,7 @@
  "http://ypcamp.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://www.jeongeup.go.kr/reserve/index.jeongeup?menuCd=DOM_000001207001000000": {
@@ -781,13 +780,13 @@
  "http://gsglamping.com/content/03reservation/02_01.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://gsglamping.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://blog.naver.com/agong8623": {
@@ -814,7 +813,7 @@
  "https://www.huyang.go.kr/main.action": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://orchardbliss.co.kr": {
@@ -832,7 +831,7 @@
  "https://reservation.knps.or.kr/member/memberLogin.action": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://reservation.knps.or.kr/contents/C/serviceGuide.do?parkId=B20": {
   "state": "ok",
@@ -847,8 +846,9 @@
  },
  "http://river.cheongyang.go.kr/reservation.asp?location=002_01": {
   "state": "dead",
-  "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "status": 0,
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "fetch failed"
  },
  "https://camping.ulju.ulsan.kr/ujcamping/index_main": {
   "state": "ok",
@@ -881,7 +881,7 @@
  "https://camp.xticket.kr/web/main?shopEncode=8918d7dcb333ee50b6d26bbef7501b526cd576f4a91f2f5bf82278f6096f486f": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://map.naver.com/p/entry/place/2024392531?lng=126.9437474&lat=37.0023798&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202608052028%26locale%3Dko%26svcName%3Dmap_pcv5%26businessCategory%3Dcamping&entry=plt&searchType=place": {
@@ -902,19 +902,17 @@
  "https://cheongpyeongsa.ticketplay.zone/portal/index": {
   "state": "dead",
   "status": 503,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://singihan.goheung.go.kr/orderP.php": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 500,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://singihan.goheung.go.kr/": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 500,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://res.knps.or.kr/contents/C/serviceGuide.do?parkId=B25": {
   "state": "ok",
@@ -924,7 +922,7 @@
  "http://badadacamp.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://montriche.net/": {
@@ -934,8 +932,9 @@
  },
  "http://www.knps.or.kr/portal/main/contents.do?menuNo=7020043": {
   "state": "dead",
-  "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "status": 0,
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "fetch failed"
  },
  "http://www.riverguide.go.kr": {
   "state": "ok",
@@ -1005,19 +1004,19 @@
  "https://camp.xticket.kr/web/main?shopEncode=5f9422e223671b122a7f2c94f4e15c6f71cd1a49141314cf19adccb98162b5b0": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.danhosand.or.kr:1002/cording/main.asp": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.danhosand.or.kr:1002/coding/sub4/sub2.asp": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030031": {
@@ -1088,7 +1087,7 @@
  "https://strawberry.mainticket.co.kr/strawberry/strawberry.aspx?companycode=0047&shopcode=0001": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://naver.me/GP2qhm3t": {
@@ -1099,13 +1098,13 @@
  "http://충주반딧불캠핑.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.gc.go.kr/sudo/main.do": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/hahadongcamping/7": {
   "state": "ok",
@@ -1136,12 +1135,12 @@
  "https://www.gc.go.kr/sudo/programs/campSite/campSiteReserve.do?mId=0304000000&csi_uid=14&r_period=1&initYear=2025&initMonth=11&initDay=": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://autocamping.bukgu.ulsan.kr/Pmreservation.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://map.naver.com/p/search/%ED%95%98%EB%8A%98%EC%86%8C%EB%A6%AC%20%EC%BA%A0%ED%94%84/place/1109151137?c=15.00,0,0,0,dh&isCorrectAnswer=true": {
@@ -1158,19 +1157,19 @@
  "http://ygauto.kr/camping/reserve.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://ygauto.kr/main/index.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.puc.or.kr/business/jinweepark.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://myeongrangstay.letsnowgo.com/": {
@@ -1197,7 +1196,7 @@
  "https://neulyesol1384.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://seorak.knps.or.kr": {
@@ -1209,7 +1208,7 @@
  "http://odalsanysyoung.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://cafe.naver.com/starsinbicheon": {
@@ -1260,7 +1259,7 @@
  "http://www.chuamautocamping.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://tickets.interpark.com/contents/search?keyword=천왕산가족캠핑장": {
@@ -1351,7 +1350,7 @@
  "http://botopia.co.kr/h/d6661/home.php": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.thatscamping.co.kr": {
   "state": "unknown",
@@ -1377,7 +1376,7 @@
  "https://naver.me/5S9zLmnF)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.namwon.go.kr/reserve/index.do?menuUid=9be51b1391d6df5e01920d03041d4c2c&historyPage=1&beginDateStr=2025-10-29&endDateStr=2025-10-30": {
   "state": "dead",
@@ -1388,7 +1387,7 @@
  "https://strawberry.mainticket.co.kr/strawberry/strawberry.aspx?companycode=0048&shopcode=0001": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://www.foresttrip.go.kr": {
@@ -1429,13 +1428,13 @@
  "http://www.knps.or.kr/front/portal/open/campingfacList.do?menuNo=7020014": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://naver.me/5jWuAOgX": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://autocamping.gtdc.or.kr/pub/reserv.do": {
   "state": "unknown",
@@ -1445,7 +1444,7 @@
  "http://www.yegreenasoop.net": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030012": {
@@ -1477,7 +1476,7 @@
  "http://r2.camperstory.com/?1419": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://m.booking.naver.com/booking/3/bizes/115592": {
@@ -1488,7 +1487,7 @@
  "http://www.옛날학교캠핑장.com/default/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/deulsori": {
   "state": "ok",
@@ -1499,7 +1498,7 @@
  "http://www.yoogarden.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://별고을.com/content/03reservation/02_01.php": {
@@ -1523,19 +1522,19 @@
  "https://caravan1004.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://www.pensionflower.net/sub5_1.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.pensionflower.net/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.instargram.com/damteo_oz_glamping": {
@@ -1551,19 +1550,19 @@
  "https://www.theharucamp.co.kr/22": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.theharucamp.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://hbdcamp.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://gjcamping.co/": {
@@ -1667,7 +1666,7 @@
  "http://camping.designtu.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.ddnayo.com/booking-calendar-status?accommodationId=100443": {
   "state": "unknown",
@@ -1698,7 +1697,7 @@
  "http://campinggo.kr/html/new_fcal.php?seq=171": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://sarangbeach.cafe24.com/": {
@@ -1715,7 +1714,7 @@
  "http://www.계곡캠핑.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://blog.naver.com/wnstj1004--": {
@@ -1742,13 +1741,13 @@
  "http://www.huiln.com/?r=home&m=camp&themacode=5&mode=view&campcode=12": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.mulnaechigi.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://anitowncamp.nowr.net/m_member/?co_id=anitowncamp": {
@@ -1771,7 +1770,7 @@
  "http://www.ccforest.or.kr/sub/sub7_1.html": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.forestcamping.net/": {
   "state": "ok",
@@ -1787,7 +1786,7 @@
  "http://www.대풍바위오토캠핑장.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://indiaround.co.kr/": {
@@ -1802,9 +1801,8 @@
  },
  "https://www.i815.or.kr/2018/tour/campsite.do": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.gscamping.com": {
   "state": "ok",
@@ -1814,9 +1812,8 @@
  },
  "https://www.i815.or.kr/campsite/camp/site.do": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.instagram.com/ceo_cream": {
   "state": "unknown",
@@ -1826,7 +1823,7 @@
  "http://tour.invil.com/front/tour/gds/data.do?contsNo=1711271&pdCd=GR00002333": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.backhugcamp.com/": {
@@ -1863,7 +1860,7 @@
  "https://slcamping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://map.naver.com/v5/entry/place/1027024612?c=14093315.7921373,4244195.9606344,15,0,0,0,dh&placePath=%2Fbooking%3Fentry=plt": {
@@ -1907,19 +1904,18 @@
  "https://healingpark.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://autocamp.haenam.go.kr/bbs/board.php?bo_table=reserv": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.saltvillage.co.kr/main/index.asp": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://autocamp.haenam.go.kr/": {
   "state": "dead",
@@ -1930,7 +1926,7 @@
  "http://www.thestarauto.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/shiningnight": {
@@ -1961,7 +1957,7 @@
  "http://greencity.gwangju.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.gomsem.co.kr/blank": {
@@ -1973,7 +1969,7 @@
  "http://r6.camperstory.com/?941": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://camfit.co.kr/camp/61aef4d945347c001e9e987d?keyword=%EA%BF%88%EA%BE%B8%EB%8A%94+%EC%BA%A0%ED%95%91%EC%9E%A5&adultCnt=2&types=autoCamping": {
@@ -2018,7 +2014,7 @@
  "http://daedeokhealing.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.neuraengigol.com/gnu/camp/campCalendar.php": {
@@ -2029,19 +2025,19 @@
  "http://dorimsacamping.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://돌풀마루.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.laonglamping.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://anitowncampgrounds.com/": {
@@ -2059,13 +2055,14 @@
  "http://campingstar.nowr1.net/member/?co_id=campingstar": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.knps.or.kr/knpshp/visit/reservation/camp.jsp?menuid=P10610&depth=3": {
   "state": "dead",
-  "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "status": 0,
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "fetch failed"
  },
  "http://worak.knps.or.kr/": {
   "state": "ok",
@@ -2092,13 +2089,13 @@
  "http://dreamcam.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://grandpark.seoul.go.kr/korea_grand/camping/reserv/reserv01.jsp?headerId=41263&menuid=41281&parentId=41282": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://camplink.co.kr/?camp=jh0105007": {
   "state": "ok",
@@ -2109,7 +2106,7 @@
  "http://seomji.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://booking.naver.com/booking/3/bizes/81832": {
@@ -2137,7 +2134,7 @@
  "http://www.munberryfarm.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://sjccglamping.co.kr": {
@@ -2155,13 +2152,13 @@
  "http://www.appleglamping.com/bbs/board.php?bo_table=glamping": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.appleglamping.com/bbs/content.php?co_id=company": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/woodsna": {
@@ -2188,23 +2185,23 @@
  "http://www.o2story.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://themacamping.com/netfu_rpension/res/realtime.html?design=2": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://themacamping.com/goods_detail.php?goodsIdx=108": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camp.xticket.kr/web/main?shopEncode=f27ad3485cf140b64341e2cc975c376d14561a12aca07349ae393d97379882c7": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.ypforest.com/main.php?sp=reserv": {
@@ -2215,7 +2212,7 @@
  "http://www.ystour.kr/tourism/tour/tourMUserList.do?mode=detail&cur_page=1&m2=-1&searchWord=&m3=&others=04&trSeqId=702": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.knps.or.kr": {
   "state": "ok",
@@ -2231,13 +2228,13 @@
  "http://ukcamp.co.kr/03reservation/reservation.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://ukcamp.co.kr/main.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.jangheung.go.kr/yuchi": {
@@ -2258,7 +2255,7 @@
  "http://www.campingzone.co.kr/BOOKING/reserv/reservation_step_01.asp?member_id=TheALL": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121200&parkNavGb=park_facView&vnewsId=165": {
@@ -2297,28 +2294,28 @@
  "http://www.badanoeul.co.kr/fhtml/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://p-valley.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://reservation.knps.or.kr/information/campInfo.action?seqId=B091001": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://campyegreena.com/test-booking-system/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://heal3001.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://포천리컴펜글.com/": {
@@ -2330,7 +2327,7 @@
  "http://포천리컴펜글.com/contents/sub0701.php": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://campyegreena.com/": {
   "state": "ok",
@@ -2352,12 +2349,12 @@
  "http://www.guryecamp.com/pension/reserve_guide.html?pid=24": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.hwgarden.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.guryecamp.com": {
@@ -2375,7 +2372,7 @@
  "http://www.hcmcamping.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.camfit.co.kr/camp/647944541fe84a001ec1641b": {
@@ -2397,7 +2394,7 @@
  "http://gamamibeach.co.kr/book_caravan.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://worecs.co.kr/": {
@@ -2408,7 +2405,7 @@
  "http://gamamibeach.co.kr/index.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.baekuncamp.co.kr": {
@@ -2431,7 +2428,7 @@
  "http://www.metapark.co.kr/bbs/board.php?bo_table=caravan": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://cafe.naver.com/maruhancamping": {
@@ -2443,37 +2440,37 @@
  "http://www.metapark.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://yp-camping.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.jeamsan.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.별소리.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://goldautocamp.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.campingzone.co.kr/BOOKING/reserv/reservation_step_01.asp?member_id=campingoak": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.wando.go.kr/tour/sub.cs?m=117": {
@@ -2485,7 +2482,7 @@
  "http://www.순천캠핑장.한국/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://tour.muan.go.kr/lotus": {
@@ -2530,19 +2527,19 @@
  "http://hw684.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://jamaerocamping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://bullsglampinghp.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://www.camfit.co.kr/camp/61303f1a13b75b001efd2c7e": {
@@ -2587,7 +2584,7 @@
  "https://meariglamping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://www.campingingokseong.co.kr/": {
@@ -2672,7 +2669,7 @@
  "http://limsglamping.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://naver.me/FtThK3iL": {
@@ -2690,7 +2687,7 @@
  "https://starrynaight.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://naver.me/G6fbY5X1": {
@@ -2701,7 +2698,7 @@
  "https://ddangddange.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://blog.naver.com/cheongnacamping": {
@@ -2722,7 +2719,7 @@
  "https://dronecamping.modoo.at/?link=cxcui9jf": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://dc.hwasun.go.kr": {
@@ -2744,13 +2741,13 @@
  "https://saltcamping.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://storywoodsglamping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://booking.naver.com/booking/3/bizes/598254": {
@@ -2830,7 +2827,7 @@
  "https://andocamping.modoo.at/?link=aq3ax6ld": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://map.naver.com/p/entry/place/1263438655?lng=127.1341211&lat=34.4775892&placePath=%2Fhome&entry=plt&c=15.00,0,0,0,dh": {
@@ -2881,7 +2878,7 @@
  "https://masilcamping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://www.instagram.com/dodo_glamping_/": {
@@ -2959,7 +2956,7 @@
  "https://www.suncheon.go.kr/tour/worcation/0004/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://www.cample336.com/bbs/board.php?bo_table=yb_room01": {
@@ -3016,7 +3013,7 @@
  "https://caravanpark.kr/product/view?pension_id=elpark205": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/1147551431?c=15.00,0,0,0,dh": {
   "state": "ok",
@@ -3158,20 +3155,20 @@
  "http://bwmt.gwangyang.go.kr/bmt/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://bwmt.gwangyang.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://getbol.muan.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "20"
  },
  "https://www.glamping407.co.kr": {
   "state": "ok",
@@ -3242,20 +3239,19 @@
  },
  "http://ok.yeosu.go.kr/ok/home/bongForest/BongForest_camp_rsvInsertCalView.do?menuId=OKONLINE0205030000": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://yeyak.suncheon.go.kr/yeyak/stay/camp/0011/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://yeyak.suncheon.go.kr/yeyak/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://map.naver.com/p/search/%EC%9D%B4%EB%93%A0%EA%B4%80%EA%B4%91%EB%86%8D%EC%9B%90/place/2003290345?placePath=/home?entry=pll&from=nx&fromPanelNum=2&timestamp=202510140907&locale=ko&svcName=map_pcv5&searchText=%EC%9D%B4%EB%93%A0%EA%B4%80%EA%B4%91%EB%86%8D%EC%9B%90&businessCategory=camping&fromNxList=true&searchType=placehttps://edengreen2025.cafe24.com/&c=15.00,0,0,0,dh": {
@@ -3426,7 +3422,7 @@
  "https://naver.me/5BcR4hcA)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://xn--bj0b46pgsbwd760lj0b.kr/": {
   "state": "ok",
@@ -3451,7 +3447,7 @@
  "http://nonsancamping.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://naver.me/xsZjNHb9": {
@@ -3478,7 +3474,7 @@
  "https://nonsancamping.modoo.at/?link=gno8mugj": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://map.naver.com/p/entry/place/1427336933?c=8.00,0,0,0,dh": {
@@ -3533,13 +3529,13 @@
  "http://wcpark.gunwi.go.kr/page/reservation": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://wcpark.gunwi.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://camfit.co.kr/": {
@@ -3569,9 +3565,8 @@
  },
  "http://ok.yeosu.go.kr/ok/stay/woongcheon/reservation/page.ok": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/kidslakcamp": {
   "state": "ok",
@@ -3598,7 +3593,7 @@
  "http://www.campingzone.co.kr/BOOKING/reserv/reservation_step_01.asp?member_id=susanac": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://windvalley88.com/": {
@@ -3669,7 +3664,7 @@
  "http://turningpoint.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://www.daejeocamping.com/": {
@@ -3686,7 +3681,7 @@
  "http://www.aincamp.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://map.naver.com/p/entry/place/1888995440?entry=plt&c=9.01,0,0,0,dh&isCorrectAnswer=true": {
@@ -3697,13 +3692,13 @@
  "http://campinggo.kr/html/new_fcal.php?seq=126": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://blog.never.com/sungminlee9": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://band.us/@beobheungli137": {
@@ -3736,7 +3731,7 @@
  "http://xn--hu1bo4emykn4s.com/sh_page/page13.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://blog.naver.com/PostList.nhn?blogId=thsdhrhd9490": {
@@ -3759,15 +3754,13 @@
  },
  "http://ddoolleh.itpage.kr/": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://ddoolleh.itpage.kr/?no=7": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://eden797.com/": {
   "state": "ok",
@@ -3789,7 +3782,7 @@
  "https://sindu57camping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://cafe.naver.com/gaechabancamp": {
@@ -3827,7 +3820,7 @@
  "http://www.woony.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://map.naver.com/p/entry/place/1209467225?c=15.00,0,0,0,dh": {
@@ -3874,7 +3867,7 @@
  "http://glcamping.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/camping_yummy_/": {
@@ -3911,13 +3904,13 @@
  "https://www.camfit.co.kr/camp/67e35388456e89001d3d2485": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/67e35388456e89001d3d2485"
  },
  "http://www.sanyaiul.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.yongducamp.kr/": {
@@ -3934,7 +3927,7 @@
  "https://camfit.co.kr/camp/632ad09a6c6133001e0bd1ee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.cpwn.kr/": {
   "state": "ok",
@@ -3950,96 +3943,97 @@
  "https://booking.naver.com/booking/3/bizes/791312": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://호수캠핑장.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://camfit.co.kr/camp/65b742ddc2e5dd001e3344ea": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://pawscamp.co.kr/reservation.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://pawscamp.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.naver.com/booking/3/bizes/397497": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/tailstar114": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/6440d5fb07abb5001ec374b5": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camping.gtdc.or.kr/DZ_reservation/reserCamping_v3.php?xch=reservation&xid=camping_reservation": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/bluegreen78218": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://김삿갓계곡캠핑장.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.bambyul.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.bambyul.co.kr/default/app/app_online.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/xevRCDuy": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/saemakgol": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "final": "https://cafe.naver.com/saemakgol"
  },
  "https://camping.gtdc.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/yogicamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/66601b77810314001ec5f2dd": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/66601b77810314001ec5f2dd"
  },
  "http://휴레스트카라반앤글램핑.com": {
@@ -4051,18 +4045,18 @@
  "http://m.cafe.naver.com/sywauto": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.boboscot.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.gbe.kr/sobaeksancamping/main.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://r2.camperstory.com/?1607": {
   "state": "dead",
@@ -4073,109 +4067,109 @@
  "http://www.satgatpension.com": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.thankqcamping.com/resv/view.hbb?cseq=3553&chk=sns&go_main=Y": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://thegoodcamping.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/waryongcheon": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/camphealing": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.naver.com/camphealing"
  },
  "https://linktr.ee/yeoncamp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.금강두승산글램핑.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://waterstar.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://www.pcamp.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://yccs.or.kr/pub/jeincamp_guide.do": {
   "state": "unknown",
   "status": 400,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EC%86%8C%EC%95%BC%EC%BA%A0%ED%94%84&ackey=c25q4sil": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.swimozicamp.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.swimozicamp.com/"
  },
  "https://tickets.interpark.com/goods/22016459": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://nol.yanolja.com/stay/domestic/10070080"
  },
  "https://map.naver.com/p/search/%EB%9D%BC%EB%9D%BC%EB%9E%9C%EB%93%9C%20%EA%B8%88%EC%82%B0/place/1945940720?c=15.00,0,0,0,dh&isCorrectAnswer=true": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/guess789": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/xcJf4Oip": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/overthemountains": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://mj9000.com": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.dssiseol.or.kr/pages/sisul/page.html?mc=0635": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.dssiseol.or.kr/pages/main/index_real.html"
  },
  "http://www.dssiseol.or.kr/pages/reservation/page.html?mc=0451": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.dssiseol.or.kr/pages/main/index_real.html"
  },
  "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004985&servletPath=%2Findex.do": {
@@ -4192,181 +4186,181 @@
  "https://new.smartplace.naver.com/bizes/place/11500041?bookingBusinessId=1464727": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.daum.net/water-camping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1193": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5XJuIkGm": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1562214566?placePath=%2Fhome"
  },
  "http://xn--hy1bu3cab2np9y7v8a.com/index.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://xn--hy1bu3cab2np9y7v8a.com/index.html"
  },
  "https://naver.me/xxYL6zMK": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1080288035?placePath=%2Fhome"
  },
  "https://www.sj.go.kr/tour/page.do?con_uid=8912&cmd=2&mnu_uid=3791": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/FzSZmUL1": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1967170958?placePath=%2Fhome"
  },
  "http://forestcaravanpark.net/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://tickets.interpark.com/goods/20003623,": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://guriuc.or.kr/cmsManage/contents.do?cmsSeq=101": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B01&deptId=B011005": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://new.smartplace.never.com/bizes/booking/1602568": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://reservation.knps.or.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://reservation.knps.or.kr/"
  },
  "http://sjglamping.com/main.htm": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/Ixb4bFzP": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/IMyAZXM6)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/campdaol": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/63a94b4b895873001f7fc469": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/63a94b4b895873001f7fc469"
  },
  "http://naver.me/FErqwY17": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://halfmooncamp.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://naver.me/5ObYDMYE": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=4021": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.7block.net/page/sub0101": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://site.onda.me/136394": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://site.onda.me/%EC%96%91%EC%96%91-%ED%95%98%EC%A1%B0%EC%8A%A4%ED%85%8C%EC%9D%B4-136394"
  },
  "https://naver.me/59vYg5C6": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1230988615?placePath=%252Fhome%253Fentry%253Dpll&searchType=place&lng=126.9457605&lat=37.7204202"
  },
  "https://www.instagram.com/dtg_camp": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://wegogo-jc.nowgo.kr/main/intro": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://moonlightcamp.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/dtg_camp/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://valley.invil.org/index.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://invil.org/"
  },
  "http://forahn.com/r/rev_make.php?pen_code=a9443&s_group_num=0": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://map.naver.com/p/entry/place/1649250309?c=15.00,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://r6.camperstory.com/?1908": {
   "state": "dead",
@@ -4377,290 +4371,291 @@
  "https://wegogo-jc.nowgo.kr/deploy": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5wrK6n0B": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/2077453188?placePath=%2Fhome"
  },
  "https://arammal.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://moonlight.letsnowgo.com/v2/deploy": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://staygreen71.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://cafe.naver.com/pinegrovecamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.daum.net/306ssb": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.0311forest.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://www.0311forest.com/"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "final": "https://www.0311forest.com/",
+  "suspect": true,
+  "lastError": "20"
  },
  "https://camfit.co.kr/camp/6971bf8470bc97001dbdaf29?keyword=%EB%8D%94+%EC%BA%A0%ED%94%84+369&adultCnt=2&types=autoCamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/the_camp_369": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.naver.com/booking/3/bizes/255171": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver..com/moktan88/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://yangjujamjam.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/moktan88/224060256428": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://usc.go.kr/reserve/page.do?mnu_uid=2797&": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/6567f8071124f4001e1695ce": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6567f8071124f4001e1695ce"
  },
  "https://blog.naver.com/campbanana": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://greenautocamp.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/black9woaf": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://greenautocamp.co.kr/skin/ilc010/GreenYeyak/IlcYeyak.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EA%B0%80%ED%99%942372&ackey=d0gztx0s": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.junoglamping.co.kr/juno/room_list.php?juno_id=8": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/5vc8Lg1j": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1379855925?placePath=%2Fhome"
  },
  "http://cafe.naver.com/deokdonghuecamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://cafe.naver.com/deokdonghuecamping"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://r.camperstory.com/?4425": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://m.thankqcamping.com/resv/view.hbb?cseq=4425&go_main=Y&path=RP"
  },
  "http://hf.cj100.net/camping.asp": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/in_the_valley__": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://m.cafe.naver.com/nestcamping23.cafe?": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/670f4db173e56a001d48b7ea": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.camfit.co.kr/camp/6409a1065664d7001e06c7de": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6409a1065664d7001e06c7de"
  },
  "https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030051&menuId=001001": {
   "state": "unknown",
   "status": 401,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/92pick": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://url.kr/vi26ts": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/search/%EC%82%B0%EC%9A%B0%EB%AC%BC%EC%BA%A0%ED%95%91%EC%9E%A5/place/31499158?lng=127.1958180&lat=37.0819874&placePath=/home?entry=pll&from=map&fromPanelNum=2&timestamp=202511071034&locale=ko&svcName=map_pcv5&searchText=%EC%82%B0%EC%9A%B0%EB%AC%BC%EC%BA%A0%ED%95%91%EC%9E%A5&businessCategory=camping&from=map&fromNxList=true&fromPanelNum=2&timestamp=202511071033&locale=ko&svcName=map_pcv5&searchText=%EC%82%B0%EC%9A%B0%EB%AC%BC%EC%BA%A0%ED%95%91%EC%9E%A5&businessCategory=camping&searchType=place&c=15.00,0,0,0,dh"
  },
  "http://cafe.naver.com/hanterfarm": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.naver.com/hanterfarm"
  },
  "https://www.glampingbom.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/1872236309?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=127.8262350&lat=35.8618823&c=15.00,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/6944f53c49f336001d659704": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6944f53c49f336001d659704"
  },
  "https://cms.seantour.com/GK001/reservation-of-accommodation.do?mode=view&articleNo=1101&article.offset=0&articleLimit=10": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/sinbulsan_basecamp": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://hcjypark.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://hcjypark.com/"
  },
  "https://camfit.co.kr/camp/6819b882f2cc84001dc1b759": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://hcjypark.com/yeyak": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.naver.com/booking/3/bizes/672857": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://knps.or.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://knps.or.kr/"
  },
  "https://naver.me/FMTMjGAf": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/2014534244?placePath=%2Finformation"
  },
  "https://www.gpfmc.or.kr/board/facList.do?stNo=11&muNo=648&muGpNo=424": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/baebang_camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.place.naver.com/accommodation/2043932086/room?entry=pll&businessCategory=camping&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnKSXCmvBO2rDHDC-QJjryC0n_R8kQZFAigKTmVCFiOtiDYPoKwIJGpsTxycQ_aem_en9XHx8KSQYiyeKgj9I8EA": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/6847f06c7ae661001de429ad?keyword=%EB%A7%88%EC%B0%A8&adultCnt=2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.glampingbom.kr/bbs/board.php?bo_table=reservation": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/2027393892?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=127.1932294&lat=38.1580290": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://sagiri134.com/reserinfo.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://sagiri134.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/starlightcamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://tfmc.huyang.co.kr:452/reservation.asp?wloc=B01": {
   "state": "dead",
@@ -4671,17 +4666,17 @@
  "https://sj.go.kr/gayasan/camping/page.do?mnu_uid=4151": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://res.knps.or.kr/contents/C/serviceGuide.do?parkId=B14": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030051": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.bongsan.kr/html/sub.php?menu=page&menu_id=16": {
   "state": "unknown",
@@ -4691,111 +4686,111 @@
  "https://m.thankqcamping.com/resv/view.hbb?cseq=4051&chk=sns&go_main=Y": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://sj.go.kr/gayasan/camping/main.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/montebianco": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/here_mannae_camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://xn--bj0b46pg2o8vgljd67d.com/default/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/beautifulcamp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.naver.com/beautifulcamp"
  },
  "http://www.buyundong-skycabin-camp.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://booking.naver.com/booking/3/bizes/379258": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://maisondeglam.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/FEUpcFN7)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://bitolove3.co.kr/html/index.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://bitolove3.co.kr/html/index.html"
  },
  "https://cafe.naver.com/likecampingcamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://maisondeglam.co.kr/res": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/FeX8EWMO)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://aoneglamping.pensionnara.co.kr/theme/basic/reservation.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.swiripark.com/index.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://aoneglamping.pensionnara.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://swiripark.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://swiripark.com/"
  },
  "https://naver.me/FxF7Aw7M)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.thankqcamping.com/resv/view.hbb?cseq=1": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/campingandgarden": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.jgcamp.kr:456/introduce.asp?location=001": {
   "state": "dead",
@@ -4806,7 +4801,7 @@
  "http://www.gp-valley.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/FLybGJUI)": {
@@ -4822,12 +4817,12 @@
  "https://naver.me/GOPesw3D)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://eco-school.ihc.go.kr/hb/camp/sub02_02": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://naver.me/5xln5CdZ": {
   "state": "unknown",
@@ -4842,17 +4837,18 @@
  "http://cafe.naver.com/cphouse": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "final": "https://cafe.naver.com/cphouse"
  },
  "https://naver.me/5chyzXxq)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5VmQSfaA)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.jgcamp.kr/": {
   "state": "dead",
@@ -4863,75 +4859,75 @@
  "http://jh2085.cafe24.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://jh2085.cafe24.com/"
  },
  "https://cafe.naver.com/skycp2004": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.yeoncheon.go.kr/reserve/contents.do?key=4963": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://jh2085.cafe24.com/default/app/app_online.php?topmenu=3&submenu=2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/xf5M90Li)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://moonglamping.co.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://moonglamping.co.kr/"
  },
  "http://xn--oi2bl1go2gxuhprg65i.jdweb.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.place.naver.com/accommodation/1449500928/home?entry=pll&businessCategory=camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.ddnayo.com/booking-calendar-status?accommodationId=15281": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://오블리비아테.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://xn--oy2bp4ffes00a55az72b.com/"
  },
  "http://www.aramirresort.com/": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/Fuz5M9s7)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.cheongam.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/xxYVUbSM)": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://lucerneglamping.com/": {
   "state": "ok",
@@ -4941,7 +4937,7 @@
  "https://테라피크닉.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://xn--bj1b32gh10atzab8l.kr/"
  },
  "https://naver.me/FtTboZwJ)": {
@@ -4952,7 +4948,7 @@
  "https://map.naver.com/p/entry/place/1289359022?c=15.00,0,0,0,dh&placePath=/room?businessCategory=camping&from=map&fromPanelNum=1&additionalHeight=76&timestamp=202507231526&locale=ko&svcName=map_pcv5&fromPanelNum=1&additionalHeight=76&timestamp=202507231520&locale=ko&svcName=map_pcv5&businessCategory=camping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/xFLu4gSD)": {
   "state": "dead",
@@ -4967,135 +4963,135 @@
  "https://www.camfit.co.kr/camp/669233afc1394b001e0843e6": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/669233afc1394b001e0843e6"
  },
  "https://banam.zapza.me/Home/realtime/R10100/productSearch": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://인더풀글램핑.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://xn--bj0b14h95dtwuvlp59a.com/"
  },
  "https://naver.me/x67bTo2E": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/2085046866?placePath=%2Fhome"
  },
  "http://wonderfulgc.iwinv.net/wonderfulgc/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://ulaanpak.staynt.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.foresttrip.go.kr/index.jsp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/againschool_camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://레드우드캠핑.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/demure_caravan/profilecard/?igsh=ZjQ1YmYxNDNhbG5l": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.dhc34.com/pension/reserve_guide.html?pid=24": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.dhc34.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://cottonglamping.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naturalvalley1.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.fermatapark.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://mango10.co.kr/roomB": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/greenstoneautocamp/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://evercom.campingt.me/3767/home/products": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://evercom.campingt.me/3767/home/index": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://bjmul.kr/index.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://everbay.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=6178": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://링크독애견파크.kr/introduction/introduction01": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030056": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/6861f88679c379001d1e6804": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6861f88679c379001d1e6804"
  },
  "http://www.gucheondongcamp.com/default/app/app_01.php": {
@@ -5106,218 +5102,218 @@
  "http://herbtown.alltheway.kr/?doc=sub_07": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://herbtown.alltheway.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://rev.cuc.or.kr/www/121?company_code=CUC12&part_code=02&days=1&date_yyyymm=202502": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/pohangcamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.ddnayo.com/booking-calendar-status?accommodationId=13543": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/1268518680?c=15.00,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/v5/entry/place/1873088598?c=14250657.3319048,4234922.7827912,13,0,0,0,dh&placePath=%2Froom%3Foquery=%25EC%25BA%25A0%25ED%2594%2584%25EB%258D%2594%25ED%258F%25AC%25EB%25A0%2588%26sm=tab_hty.top%26tqi=hFGJfdp0J1ZssmSY46Gssssstfd-360662": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1873088598?c=14250657.3319048,4234922.7827912,13,0,0,0,dh&placePath=%2Froom%3Foquery=%25EC%25BA%25A0%25ED%2594%2584%25EB%258D%2594%25ED%258F%25AC%25EB%25A0%2588%26sm=tab_hty.top%26tqi=hFGJfdp0J1ZssmSY46Gssssstfd-360662"
  },
  "https://blog.naver.com/cjsdudghk208": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://gayacamping.cafe24.com/html/reserve.php?cate=01": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://포천탑글램핑.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://xn--bj0b46pzrrd1dsrelpc.kr/"
  },
  "https://naver.me/IMnTJdC6": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/6623bc7a76716a001e892007": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6623bc7a76716a001e892007"
  },
  "https://map.naver.com/p/entry/place/1162550635?lng=127.3081183&lat=37.1189192&placePath=%2Froom%3F&entry=plt&searchType=place&c=15.00,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.xn--jj0bn3viuefqbv6k.com/bbs/board.php?bo_table=reserv&mode=step1&sch_year=2022&sch_month=5&sch_day=2022-05-04": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.xn--jj0bn3viuefqbv6k.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://mscamp.napage.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.gjgcamp2.com/": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/6673e179703006001e1058fc": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6673e179703006001e1058fc"
  },
  "https://naver.me/IGJCFYh6": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1201806903?lng=127.3200284&lat=38.0892413&placePath=%2Fhome&searchType=place"
  },
  "https://www.foresttrip.go.kr/main.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://bonita-caravan.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/2011000253?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202601141056&locale=ko&svcName=map_pcv5&businessCategory=pension": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/camp_1361": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://danyangglamping.com/contents/main.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.glamforet.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://www.glamforet.com/"
  },
  "https://www.instagram.com/sansan25_6/#": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/F16zgrny": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/2026524347?placePath=%2Fhome"
  },
  "https://camfit.co.kr/camp/6825344f4904b1001dadac48": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.place.naver.com/accommodation/2058689240/room?entry=pll&businessCategory=camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/685629696b5d2b001d150f54": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.cafe.naver.com/ca-fe/web/cafes/31426048": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/68d1092673873e001d6c9a85": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/68d1092673873e001d6c9a85"
  },
  "http://mscaravan.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://m.booking.naver.com/booking/6/bizes/1352085": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.gusipo-glamping.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.daum.net/ygcamping/aaj2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.daum.net/ygcamping/aaj2"
  },
  "https://www.instagram.com/bkherb/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/placec.glamping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.daum.net/ygcamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.daum.net/ygcamping"
  },
  "http://jejuincaravan.com/contents/main.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/6267933d5b69c8001e38b842": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/6267933d5b69c8001e38b842"
  },
  "http://sol-bat.com/wanee/index.php": {
@@ -5328,377 +5324,378 @@
  "http://mongsanporesort.cafe24.com/?page_id=951": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/65a09b77180f07001edd948d": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/65a09b77180f07001edd948d"
  },
  "https://map.naver.com/p/entry/place/1756037871?lng=128.9287263&lat=37.6879875&placePath=%2Fhome&entry=plt&searchType=place": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/ttt_camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://ggtour.or.kr/camping/main.web": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.oneulbamn.com/service/list_detail?p_id=jejuincara&startdate=20260114&enddate=20260115&ppnum=2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://www.oneulbamn.com/service/list_detail?p_id=jejuincara&startdate=20261226&enddate=20261227&ppnum=2"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "final": "https://www.oneulbamn.com/service/list_detail?p_id=jejuincara&startdate=20270102&enddate=20270103&ppnum=2"
  },
  "http://sagehill.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.naver.com/booking/3/bizes/1093868": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/67d27c661de7af001dbee773": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/67d27c661de7af001dbee773"
  },
  "https://booking.ddnayo.com/booking-calendar?accommodationId=104609": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://daallcamping.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/1936221363?c=15.00,0,0,0,dh&placePath=/room?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202601131449&locale=ko&svcName=map_pcv5&businessCategory=camping&fromPanelNum=1&additionalHeight=76&timestamp=202601131448&locale=ko&svcName=map_pcv5&businessCategory=camping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://soorim.webbit.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.lavadome.co.kr/tour.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.foresttrip.go.kr/pot/rm/fa/selectCmpgrArmpListView.do?hmpgId=ID02030127&menuId=002002002": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://castraglamping.co.kr/index.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.camfit.co.kr/camp/67f755de556aaa001d694656": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://camfit.co.kr/camp/67f755de556aaa001d694656"
  },
  "https://map.naver.com/p/search/%EC%B9%B4%EB%9D%BC%EB%B0%98%EC%BA%A0%ED%95%91%20%EA%B3%A0%EC%9A%94/place/35022087?placePath=/room?entry=pll&from=nx&fromPanelNum=2&timestamp=202601131523&locale=ko&svcName=map_pcv5&searchText=%EC%B9%B4%EB%9D%BC%EB%B0%98%EC%BA%A0%ED%95%91%20%EA%B3%A0%EC%9A%94&businessCategory=camping&level=top&guest=2&checkin=20260114&checkout=20260115&fromNxList=true&searchType=place&c=15.95,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://daallcamping.nowgo.kr/reservation": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://musimgol.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/2054457813?placePath=/room?entry=plt&fromPanelNum=1&additionalHeight=76&timestamp=202601131538&locale=ko&svcName=map_pcv5&businessCategory=camping&fromPanelNum=1&additionalHeight=76&timestamp=202601131538&locale=ko&svcName=map_pcv5&businessCategory=camping&from=map&searchType=place&lng=127.7645977&lat=38.1413077&c=16.69,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/ami1004ami": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/mmd_camp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.naver.com/booking/3/bizes/1362691": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5kxNLUYq": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/2069442924?placePath=%2Fhome"
  },
  "https://naver.me/FytpbKc5": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/2053755737?placePath=%2Finformation"
  },
  "https://www.thebeachglamping.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.thebeachglamping.com/"
  },
  "https://naver.me/FpPZrekb": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1246714791?placePath=%2Fhome"
  },
  "http://계절감각.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://xn--p39a3a96bq68f.kr/"
  },
  "https://cafe.naver.com/greenseacamp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.campingtalk.me/partner/calendar?campid=3880": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/2066747227?placePath=/room?entry=plt&from=map&fromPanelNum=1&additionalHeight=76&timestamp=202601131638&locale=ko&svcName=map_pcv5&businessCategory=camping&from=map&fromPanelNum=1&additionalHeight=76&timestamp=202601131638&locale=ko&svcName=map_pcv5&businessCategory=camping&searchType=place&lng=127.1343295&lat=38.1276509&c=15.00,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/F0AzdO0p": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://xn--m01b77bd5fca25p510ashleka172c.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/clublespia/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://xn--9t4b21glrhh0c79f.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/campgrinb": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/F9hiJRCE": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1779363731?placePath=%2Fhome"
  },
  "https://booking.ddnayo.com/booking-calendar-status?accommodationId=105634": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/the.glam_glamping/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/2057629215?placePath=/room?entry=plt&from=map&fromPanelNum=1&additionalHeight=76&timestamp=202601131718&locale=ko&svcName=map_pcv5&businessCategory=camping&from=map&fromPanelNum=1&additionalHeight=76&timestamp=202601131718&locale=ko&svcName=map_pcv5&businessCategory=camping&searchType=place&lng=128.1070930&lat=37.8725789&c=14.60,0,0,3,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/ami_hill__": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.donghwacamping.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://camfit.co.kr/camp/69182913c584bd001dd6ee88": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/690222210b7ca1001d3cfd83/690aac9bb6ec55001d715984": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camping-goyo.imweb.me/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camp.yeojuuc.or.kr/gsmc": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://tickets.interpark.com/goods/20004468": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://nol.yanolja.com/stay/domestic/10070078"
  },
  "https://www.snowpeak.co.kr/campfield/camps": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.snowpeak.co.kr/campfield": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://tickets.interpark.com/goods/20004637": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://nol.yanolja.com/stay/domestic/10070076"
  },
  "https://www.instagram.com/goslow_camping": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/yongoreum_valley": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://badayosae.com/reserve.html?reserve=gd": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://mirihae.com/gsmc/camping/Q86949745?gateToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJFTlRFUklOR19UT0tFTiIsImV4cCI6MTc2ODIwNDE2MiwiVE9LRU5fSUQiOiJjNmI1ODg3OTFhMDM0YTc3YjNmNDE0M2NlMjdhNGZmNSIsIkdST1VQX0lEIjoiNjZkYWNmYWM2OThlNmMxZGZjNjQ1NTY2In0.CGiGVzSnBT0cu6eo9aC3EQl84_c7MzQ3o7zeCidUs5w": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cdn.mirihae.com/entering.html?uri=https://yeojuuc.or.kr/camping/gsmc/camping/Q86949745"
  },
  "https://search.naver.com/search.naver?sm=tab_sug.top&where=nexearch&query=%EC%82%B0%EC%B2%AD+%EC%98%A4%EC%8A%A4%ED%85%8C%EC%9D%B4&oquery=%EA%B3%A0%EC%BA%A0%ED%95%91&tqi=i5MQjsprvOsssiyMSZRsssssskd-479645&acq=dhtmxpdl&acr=5&qdt=0": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.yeongdo.go.kr/marinocamping/main.web": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "suspect": true,
+  "lastError": "20"
  },
  "https://www.ddcsiseol.or.kr/main/content/view/MN02030000.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://camp-1.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://mountainandcompanioncamping.co.kr/pages/history": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/skywaycamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://cafe.naver.com/skywaycamping"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://mountainandcompanioncamping.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/v5/entry/place/1162539080?c=14202286.2079039,4572938.1757507,13,0,0,0,dh&placePath=%2Fhome%3Fentry=plt": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1162539080?c=14202286.2079039,4572938.1757507,13,0,0,0,dh&placePath=%2Fhome%3Fentry=plt"
  },
  "https://hongsunggloria.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://www.o-stay.kr/html/index.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.o-stay.kr/html/index.html"
  },
  "https://blog.naver.com/dwdw7141": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/search/%EC%98%A4%EC%88%B2%EB%8F%84%EC%88%B2/place/1188950815?c=15.00,0,0,0,dh&isCorrectAnswer=true": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/Fr7U3roa": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1813522667?placePath=%2Finformation"
  },
  "http://cafe.naver.com/hillsidecamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.naver.com/hillsidecamping"
  },
  "http://scglamping.net/web/fc-type/reservation.php?biz_code=P201806018": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/mulbitjung/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://binggisil.com/sub04/booking.php": {
   "state": "ok",
@@ -5708,186 +5705,189 @@
  "http://scglamping.net": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://scglamping.net/"
  },
  "http://cafe.naver.com/taeancamp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://cafe.naver.com/taeancamp"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.thankqcamping.com/resv/view.hbb?cseq=1537&go_main=Y&path=RP": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://stay.sosyge.net/bUEmHySAz6cAITNnDCoK/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "suspect": true,
+  "lastError": "20"
  },
  "https://www.cheonggyeglamping.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://cafe.naver.com/dalsurp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "final": "https://cafe.naver.com/dalsurp"
  },
  "https://www.anseong.go.kr/tourPortal/camp/main.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.campingkorea.or.kr/reservation/06.htm": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.yeongdo.go.kr/marinocamping": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://www.yeongdo.go.kr/marinocamping/00023/00063.web"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "final": "https://www.yeongdo.go.kr/marinocamping/00023/00063.web",
+  "suspect": true,
+  "lastError": "20"
  },
  "http://www.campingkorea.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.campingkorea.or.kr/"
  },
  "https://naver.me/FIfG6muz": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1500526309?placePath=%2Fhome"
  },
  "https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B01&deptId=B012002": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.campingtalk.me/pubsec/camp/3827/main": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.naver.com/gyeback": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
-  "final": "https://cafe.naver.com/gyeback"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/6794ffbd1d3bae001d7e1e68?keyword=%EA%B5%AC%ED%95%99&adultCnt=2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://cafe.daum.net/ghoc": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.daum.net/ghoc"
  },
  "http://www.seclub.kr/24": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/jeepsin2282/221609501888": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/search/%EB%B3%84%EB%B9%9B%EA%B0%AF%EB%B2%8C%EC%BA%A0%ED%95%91%EC%9E%A5/place/1144705315?c=15.00,0,0,0,dh&placePath=%3Fentry%253Dpll": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.pyeongtaek.go.kr/camp/main.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cocovivaldi.campingt.me/3124/home/index": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://star-campnic.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://map.naver.com/p/entry/place/37629291?placePath=/room?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202512171708&locale=ko&svcName=map_pcv5&businessCategory=camping&fromPanelNum=1&additionalHeight=76&timestamp=202512171708&locale=ko&svcName=map_pcv5&businessCategory=camping&c=15.00,0,0,0,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://joypark24h.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.uuc.or.kr/base/member/cert/view?menuLevel=2&menuNo=62&uri=%2Fcamp%2Fcamp%2Freservation%2Flist%3FmenuLevel%3D2%26menuNo%3D102": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/mgi74": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cocovivaldi.campingt.me/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cocovivaldi.campingt.me/3124/home/index"
  },
  "https://caravan92.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://caravan92.com/"
  },
  "https://naver.me/FOZsgAOp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1722943482?lng=126.1512043&lat=36.8358978&placePath=%2Fhome&entry=plt&searchType=place"
  },
  "https://naver.me/xhzGgWW9": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1232081048?placePath=%2Fhome"
  },
  "https://naver.me/xBMqWMFt": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1067866324?placePath=%2Finformation"
  },
  "http://sbfarmcamp.com/": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.uuc.or.kr/camp/main/view": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5PlGM9nl": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/20009620?placePath=%2Finformation"
  },
  "https://naver.me/FfeErr9r),": {
@@ -5898,7 +5898,7 @@
  "https://blog.naver.com/psm8779": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.xn--dm2b95g82rrwb37jlsb.com/": {
   "state": "ok",
@@ -5908,17 +5908,17 @@
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030014": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://dongwolsup.com/skin2/index.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://thestyle-glamping.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://thestyle-glamping.co.kr/"
  },
  "http://www.xn--dm2b95g82rrwb37jlsb.com/reservation.php?id=1": {
@@ -5929,37 +5929,37 @@
  "http://www.ypcleancamp.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/5FmSwzzn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1521047050?placePath=%2Fbooking"
  },
  "https://gugog.ticketplay.zone/portal/index": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/5bVSKrOR": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1064502969?placePath=%2Fhome"
  },
  "https://www.kalcamping.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://kalcamping.kr/"
  },
  "https://m.thankqcamping.com/resv/view.hbb?cseq=3335&go_main=Y&path=%EA%BC%90": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://rsvt.co.kr:1447/rsvt_web_jw/index.html?p_id=ypccamp": {
   "state": "ok",
@@ -5969,109 +5969,109 @@
  "http://mujuthesweet.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://mujuthesweet.com/include/reservation.php?biz_code=P202007003&tab=1": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/G4W56Ylf": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1617246759?placePath=%2Fhome"
  },
  "http://psq0615.penbang.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://naver.me/I55abeAF": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1267763026?placePath=%2Fhome"
  },
  "https://booking.ddnayo.com/booking-calendar-status?accommodationId=103943": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.xn--vk5bo1af7m09cs0ca273a.com/camping/reserve_guide.html?pid=24": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/camp_here_/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5l74iG8B": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1626222552?placePath=%2Fhome"
  },
  "http://www.danyangcamping.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/GOPEvdgn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1134147172?placePath=%2Fhome"
  },
  "https://cafe.naver.com/campingstay?iframe_url=/MyCafeIntro.nhn%3Fclubid=31252386": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://lakehillcamp.com/reserve.html?id=reserve,": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://lakehillcamp.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://booking.ddnayo.com/booking-calendar?accommodationId=103731": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/net0524": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/5PVmIPB2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1525317368?lng=127.4220352&lat=37.571114&placePath=%2Fhome&entry=plt&searchType=place"
  },
  "https://www.펀펀오토캠핑장.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.xn--vk5bo1af7m09cs0ca273a.com/main/index.html"
  },
  "https://map.naver.com/p/entry/place/36886815?placePath=%2Froom": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/xxFXScRF": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1854296589?placePath=%2Finformation"
  },
  "https://naver.me/GgWlAJ7D": {
@@ -6083,7 +6083,7 @@
  "https://www.instagram.com/lazybird_joe": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://naver.me/FG7YSqfe": {
   "state": "ok",
@@ -6094,17 +6094,17 @@
  "https://www.instagram.com/camp_heynol": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://xn--bj0b23klocpb358u.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://joyforeglamping.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://양주글램핑.kr,": {
@@ -6168,12 +6168,12 @@
  "http://xn--oi2bl1gt7jm2i7xf1e.com/include/reservation.php?biz_code=P202311013&tab=1": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://xn--oi2bl1gt7jm2i7xf1e.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://양주글램핑.kr": {
   "state": "unknown",
@@ -6183,7 +6183,7 @@
  "https://naver.me/xLsjm0oH": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://map.naver.com/p/entry/place/1830589162?placePath=%2Finformation"
  },
  "https://naver.me/xLWACsL2": {
@@ -6206,7 +6206,7 @@
  "https://youtube.com/@신두리오렌지캠핑장": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.youtube.com/@%EC%8B%A0%EB%91%90%EB%A6%AC%EC%98%A4%EB%A0%8C%EC%A7%80%EC%BA%A0%ED%95%91%EC%9E%A5"
  },
  "https://남해에코캠핑장.com/": {
@@ -6218,12 +6218,12 @@
  "http://misancamping.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://museumbcaravan.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://dongback.brsisul.or.kr:451/": {
   "state": "dead",
@@ -6275,7 +6275,7 @@
  "https://www.makeus.net/66404": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://www.makeus.net/view/notice/inactive/66404"
  },
  "http://sanchoncaravan.com/": {
@@ -6292,7 +6292,7 @@
  "http://www.violinglamping.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://xn--ok0bo7fm1e4tfnx1alojppa.com/": {
@@ -7046,7 +7046,7 @@
  "https://booking.naver.com/booking/3/bizes/731033": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.thankqcamping.com/resv/view.hbb?cseq=17660&go_main=Y&path=RP": {
   "state": "ok",
@@ -7516,7 +7516,7 @@
  "https://www.instagram.com/_lalaplace_/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://map.naver.com/p/entry/place/1243936511": {
   "state": "ok",
@@ -7767,7 +7767,7 @@
  "https://autocamping.bukgu.ulsan.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.통영글램핑.kr/main/index.html": {
@@ -7995,7 +7995,7 @@
  "http://www.campingsearch.co.kr/campReserve/reserveTableStatus.asp?idx=316": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/kjcamping/2036": {
   "state": "ok",
@@ -9993,7 +9993,7 @@
  "https://www.gumicamp.com/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.instagram.com/camping_view_": {
   "state": "unknown",
@@ -10415,9 +10415,10 @@
   "checkedAt": "2026-12-28T00:55:36.341Z"
  },
  "https://www.cnstc.or.kr/gjcamping/main/main.action": {
-  "state": "unknown",
-  "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "state": "dead",
+  "status": 0,
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "20"
  },
  "https://breezehill.co.kr/?param=index": {
   "state": "ok",
@@ -10430,9 +10431,10 @@
   "checkedAt": "2026-12-28T00:55:36.341Z"
  },
  "https://www.cnstc.or.kr/gjcamping/main/member/login.action?q=67186b77773f38debc028c1b1fedbb0ca0bbd7900fa0b5b8f393f748aab61c60": {
-  "state": "unknown",
-  "status": 403,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "state": "dead",
+  "status": 0,
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "20"
  },
  "https://thebomnal2791.modoo.at/": {
   "state": "dead",
@@ -10513,7 +10515,7 @@
  "https://banggil.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://blog.naver.com/sorara2": {
@@ -11390,7 +11392,7 @@
  "https://gentlepetparadise.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://moraejaecamp.com/": {
@@ -12215,7 +12217,7 @@
  "https://muheulgugokpension.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://www.camfit.co.kr/camp/6501b143f04b3a001edef9c6": {
@@ -12469,8 +12471,8 @@
  "https://boeun.go.kr/samgacamp/main.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
-  "error": "20"
+  "checkedAt": "2027-01-02T01:38:12.798Z",
+  "error": "fetch failed"
  },
  "https://boeun.go.kr/bukamcamp/main.php": {
   "state": "dead",
@@ -13236,7 +13238,7 @@
  "https://map.naver.com/p/entry/place/1306286004?lng": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://iwall.barunweb.co.kr/": {
   "state": "dead",
@@ -13657,23 +13659,23 @@
  "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "20"
  },
  "https://www.sglamping.com/order_cal.html?year=2020&month=05": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://www.sglamping.com/index.html": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://gamponuri.co.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "http://gamponuri.co.kr/"
  },
  "http://www.orcamping.co.kr/": {
@@ -13695,7 +13697,7 @@
  "http://dalbitgoun.co.kr/index.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://jejucampingstory.com": {
@@ -13723,7 +13725,7 @@
  "http://cafe.daum.net/gurumpo/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://cafe.daum.net/gurumpo"
  },
  "https://www.campingtalk.me/partner/calendar?campid=3896": {
@@ -13739,13 +13741,13 @@
  "https://htcamp.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://store.camfit.co.kr/camp/642cdbaacc25eb001e0ec4e9": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://cafe.naver.com/shinhwacamp": {
@@ -13777,12 +13779,12 @@
  "https://booking.naver.com/booking/3/bizes/438": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.mtcampsite.co.kr/default/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://blog.naver.com/seonjangnoel": {
   "state": "ok",
@@ -13807,7 +13809,7 @@
  "https://jawsglamping.modoo.at/": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "http://섬진강향가오토캠핑장.com/?r=home&c=5/19": {
@@ -13844,7 +13846,7 @@
  "https://map.naver.com/p/entry/place/2044520236?lng=129.5745805&lat=36.0605099&placePath=%2Froom%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611110915%26locale%3Dko%26svcName%3Dmap_pcv5%26businessCategory%3Dcamping%26entry%3Dbmp&entry=plt&searchType=place&c=15.00,0,0,2,dh": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://cafe.naver.com/plumcamping": {
   "state": "ok",
@@ -13916,13 +13918,13 @@
  "http://www.bsnr.co.kr/reserve/reserve.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.bsnr.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://blog.naver.com/khr4600": {
@@ -13972,7 +13974,7 @@
  "http://www.parkofdream.com/kor/kor_rese.do": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T03:50:57.201Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://덕유산글램핑.com": {
   "state": "unknown",
@@ -13982,13 +13984,13 @@
  "http://www.campfive.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://www.campfive.kr/page/reservation3.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://xn--9t4b11duur.com/include/reservation.php?biz_code=P202108012&tab=1": {
@@ -14009,7 +14011,7 @@
  "http://camping.suseong.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://santaforet.com": {
@@ -14021,12 +14023,12 @@
  "https://foresttrip.go.kr/indvz/main.do?hmpgId=ID02030023": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.leenpark.co.kr/niabbs5/inc.php?inc=yuyak": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://www.camfit.co.kr/camp/6a9fcb7e58468b001d0bf942": {
@@ -14038,13 +14040,13 @@
  "http://forestown.geumsan.go.kr/html/kr/index.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "http://forestown.geumsan.go.kr/html/kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "fetch failed"
  },
  "https://gaeddongine.pages.dev/": {
@@ -14080,7 +14082,7 @@
  "https://cafe.naver.com/daeduncamp": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "http://www.gumihy.com/": {
   "state": "ok",
@@ -14130,28 +14132,28 @@
  "https://mirhill.modoo.at/?link=38xi9il2": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-29T03:50:57.201Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "error": "modoo 서비스 종료"
  },
  "https://camfit.co.kr/camp/66c2e15e1b10f4001e149090": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://camfit.co.kr/camp/66823d41a4e891001ec94bf9": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://choriauto.campingt.me/3849/home/index": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://hwaon.cpground.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://euphoriaglamping.com/": {
   "state": "ok",
@@ -14182,23 +14184,23 @@
  "https://www.campingtalk.me/partner/calendar?campid=3627": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://instagram.com/laon_campnic": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-26T00:30:56.333Z"
+  "checkedAt": "2027-01-02T01:38:12.798Z"
  },
  "https://m.site.naver.com/2nd6P": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://glamtop-video.pages.dev/place"
  },
  "http://raetaeric.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-26T00:30:56.333Z",
+  "checkedAt": "2027-01-02T01:38:12.798Z",
   "final": "https://raetaeric.com/"
  },
  "https://intheskyresort.com": {
